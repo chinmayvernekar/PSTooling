@@ -1,21 +1,21 @@
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-year]').forEach(year => { year.textContent = new Date().getFullYear(); });
-  if (document.title.includes('PS Toolings')) document.title = document.title.replaceAll('PS Toolings', 'Pro CADCAM Services');
+
   const nav = document.querySelector('.site-nav');
   const isServices = location.pathname.endsWith('/services.html');
 
-  document.querySelectorAll('.brand').forEach(brand => {
-    brand.innerHTML = '<span class="brand-mark" aria-hidden="true"><i></i></span><span class="brand-wordmark"><strong>Pro CADCAM Services</strong><small>Imagine · Think · Create</small></span>';
-    brand.setAttribute('aria-label', 'Pro CADCAM Services — Imagine, Think, Create');
-  });
+
+
+
+
   if (nav && !nav.querySelector('a[href="portfolio.html"]')) nav.querySelector('a[href="infrastructure.html"]')?.insertAdjacentHTML('beforebegin', '<a href="portfolio.html">Portfolio</a>');
 
   const servicesLink = nav?.querySelector('a[href="services.html"]');
   if (servicesLink && !nav.querySelector('.nav-dropdown')) servicesLink.outerHTML = `<details class="nav-dropdown${isServices ? ' is-active' : ''}"><summary>Services <span aria-hidden="true">⌄</span></summary><div class="dropdown-menu"><a href="services.html#molds">Plastic Injection Mold Making</a><a href="services.html#molding">Plastic Injection Molding</a><a href="services.html#rapid">Soft / Pilot / Rapid Tooling with Part Production</a><a href="services.html#components">Precision Components &amp; Assemblies</a></div></details>`;
 
   document.querySelectorAll('a[href="tel:+919820079110"]').forEach(phone => {
-    if (!phone.parentElement.querySelector('a[href="tel:+918779535340"]')) phone.insertAdjacentHTML('afterend', '<a href="tel:+918779535340">+91 87795 35340</a>');
-  });
+    if (!phone.parentElement.querySelector('a[href="tel:+918779535340"]')) phone.insertAdjacentHTML('afterend', '<a href="tel:+918779535340">+91 87795 35340</a>');  });
+
 
   const equipment = document.querySelector('.support-equipment');
   if (equipment && !equipment.textContent.includes('Injection molding')) equipment.insertAdjacentHTML('beforeend', '<span>140T × 2 and 180T injection molding machines</span>');
@@ -68,6 +68,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const body = [`Name: ${data.get('name')}`, `Email: ${data.get('email')}`, `Company: ${data.get('company') || 'Not provided'}`, `Phone: ${data.get('phone') || 'Not provided'}`, `Service: ${data.get('service')}`, '', 'Project details:', data.get('message')].join('\n');
     const status = form.querySelector('.form-status');
     if (status) { status.textContent = 'Opening your email application with the enquiry…'; status.classList.add('is-success'); }
-    window.location.href = `mailto:prakash@procadindia.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  });
+    window.location.href = `mailto:prakash@procadindia.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;  });
+
 });
