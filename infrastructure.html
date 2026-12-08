@@ -31,6 +31,7 @@
     </header>
     <main id="main">
         <section class="page-hero page-hero--infra">
+            <div class="hero-grid" aria-hidden="true"></div>
             <div class="container">
                 <p class="eyebrow"><span></span> Shop-floor capability</p>
                 <h1>Capacity with<br><em>control.</em></h1>
@@ -39,7 +40,10 @@
         </section>
         <section class="section equipment-intro">
             <div class="container split-heading">
-                <p class="section-kicker">01 / Equipment</p>
+                <div class="infra-kicker-col">
+                    <p class="section-kicker">01 / Equipment</p>
+                    <p class="infra-meta">In-House Toolroom · Mumbai</p>
+                </div>
                 <div>
                     <h2>Capability that starts<br><em>on the shop floor.</em></h2>
                     <p>Our CNC, EDM and support equipment gives the team the flexibility to tackle precise cavity work,
@@ -49,8 +53,35 @@
         </section>
         <section class="equipment-table-section">
             <div class="container">
-                <div class="table-wrap">
-                    <table>
+                <div class="infra-metrics" aria-label="Shop-floor capacity highlights">
+                    <div class="infra-metric">
+                        <span>Peak spindle</span>
+                        <strong>20,000 RPM</strong>
+                        <small>High-speed contouring</small>
+                    </div>
+                    <div class="infra-metric">
+                        <span>Max travel</span>
+                        <strong>1,100 × 650 mm</strong>
+                        <small>Cosmos CVM1160 envelope</small>
+                    </div>
+                    <div class="infra-metric">
+                        <span>EDM &amp; CNC</span>
+                        <strong>5 Machines</strong>
+                        <small>Hurco, Cosmos, Electronica &amp; Vinpak</small>
+                    </div>
+                    <div class="infra-metric">
+                        <span>Molding presses</span>
+                        <strong>140T – 180T</strong>
+                        <small>3 Precimold injection units</small>
+                    </div>
+                </div>
+                <div class="infra-table-shell">
+                    <div class="table-bar">
+                        <span>EQUIPMENT SCHEDULE · IN-HOUSE CAPACITY</span>
+                        <span>7 CORE PRODUCTION UNITS</span>
+                    </div>
+                    <div class="table-wrap infra-table-wrap">
+                        <table>
                         <thead>
                             <tr>
                                 <th>Machine</th>
@@ -66,71 +97,80 @@
                             <tr>
                                 <td><strong>Hurco VMX4</strong></td>
                                 <td>Hurco</td>
-                                <td>610 × 510 × 610</td>
-                                <td>738 × 510</td>
-                                <td>12,000 RPM</td>
-                                <td>1</td>
+                                <td class="mono-cell">610 × 510 × 610</td>
+                                <td class="mono-cell">738 × 510</td>
+                                <td class="mono-cell">12,000 RPM</td>
+                                <td><span class="qty-pill">1</span></td>
                                 <td>High-speed, high-torque cavity milling</td>
                             </tr>
                             <tr>
                                 <td><strong>Hurco VM10 / VM10i</strong></td>
                                 <td>Hurco</td>
-                                <td>660 × 406 × 508</td>
-                                <td>762 × 406</td>
-                                <td>10,000–20,000 RPM</td>
-                                <td>1</td>
+                                <td class="mono-cell">660 × 406 × 508</td>
+                                <td class="mono-cell">762 × 406</td>
+                                <td class="mono-cell">10,000–20,000 RPM</td>
+                                <td><span class="qty-pill">1</span></td>
                                 <td>Precision machining &amp; high-speed contouring</td>
                             </tr>
                             <tr>
                                 <td><strong>Cosmos CVM1160</strong></td>
                                 <td>Cosmos</td>
-                                <td>1,100 × 650 × 600</td>
-                                <td>1,250 × 600</td>
-                                <td>8,000 RPM</td>
-                                <td>1</td>
+                                <td class="mono-cell">1,100 × 650 × 600</td>
+                                <td class="mono-cell">1,250 × 600</td>
+                                <td class="mono-cell">8,000 RPM</td>
+                                <td><span class="qty-pill">1</span></td>
                                 <td>Large-scale heavy stock removal</td>
                             </tr>
                             <tr>
                                 <td><strong>Spark EDM</strong></td>
                                 <td>Electronica</td>
-                                <td>300 × 400 × 500</td>
-                                <td>300 × 400</td>
-                                <td>—</td>
-                                <td>1</td>
+                                <td class="mono-cell">300 × 400 × 500</td>
+                                <td class="mono-cell">300 × 400</td>
+                                <td class="mono-cell">—</td>
+                                <td><span class="qty-pill">1</span></td>
                                 <td>Spark erosion for sharp internal geometry</td>
                             </tr>
                             <tr>
                                 <td><strong>EDM</strong></td>
                                 <td>Vinpak</td>
-                                <td>400 × 400 × 550</td>
-                                <td>400 × 400</td>
-                                <td>—</td>
-                                <td>1</td>
+                                <td class="mono-cell">400 × 400 × 550</td>
+                                <td class="mono-cell">400 × 400</td>
+                                <td class="mono-cell">—</td>
+                                <td><span class="qty-pill">1</span></td>
                                 <td>Spark erosion for sharp internal geometry</td>
                             </tr>
                             <tr>
                                 <td><strong>Precimold 140T</strong></td>
                                 <td>Precimold</td>
-                                <td>—</td>
-                                <td>—</td>
-                                <td>—</td>
-                                <td>2 nos</td>
+                                <td class="mono-cell">—</td>
+                                <td class="mono-cell">—</td>
+                                <td class="mono-cell">—</td>
+                                <td><span class="qty-pill">2 nos</span></td>
                                 <td>Injection molding</td>
                             </tr>
                             <tr>
                                 <td><strong>Precimold 180T</strong></td>
                                 <td>Precimold</td>
-                                <td>—</td>
-                                <td>—</td>
-                                <td>—</td>
-                                <td>1 no</td>
+                                <td class="mono-cell">—</td>
+                                <td class="mono-cell">—</td>
+                                <td class="mono-cell">—</td>
+                                <td><span class="qty-pill">1 no</span></td>
                                 <td>Injection molding</td>
                             </tr>
                         </tbody>
                     </table>
+                    </div>
                 </div>
-                <div class="support-equipment"><span>Surface grinding</span><span>Radial drilling</span><span>2 × bench
-                        drills</span><span>ACE 500 CNC lathe</span></div>
+                <div class="support-box">
+                    <span class="support-label">Support &amp; auxiliary equipment</span>
+                    <div class="support-equipment">
+                        <span>Surface grinding</span>
+                        <span>Radial drilling</span>
+                        <span>2 × bench drills</span>
+                        <span>ACE 500 CNC lathe</span>
+                        <span>140T × 2 and 180T injection molding machines</span>
+                    </div>
+                </div>
             </div>
         </section>
         <section class="section machine-feature">
@@ -140,30 +180,76 @@
                     <h2>Toolpaths are only<br>as good as their<br><em>execution.</em></h2>
                     <p>The Hurco WinMax control platform supports both conversational programming and complex
                         CAM-generated G-code. Native solid-model import helps the operator work directly with part
-                        geometry at the machine.</p><a class="text-link" href="services.html#molds">View mold-making
-                        capability <span>→</span></a>
+                        geometry at the machine.</p>
+                    <div class="control-pills">
+                        <span>Conversational + NC</span>
+                        <span>Solid-Model Import</span>
+                    </div>
+                    <a class="text-link" href="services.html#molds">View mold-making capability <span>→</span></a>
                 </div>
-                <div class="machine-image"><img
-                        src="https://static.wixstatic.com/media/8246d9_d55d79b837fa4dcbbc5de5de3e5ee301~mv2.jpg/v1/fill/w_1200,h_600,al_c,q_85,enc_avif,quality_auto/1___VMX24i-XP-Angle_edited.jpg"
-                        alt="Hurco CNC machining centre"><span class="machine-tag">HURCO / CNC VMC</span></div>
+                <figure class="machine-image">
+                    <div class="media-bar"><span>02 / CNC PLATFORM</span><span>HURCO VMX24i · WINMAX®</span></div>
+                    <div class="machine-stage">
+                        <img src="assets/images/content/cnc-machine.jpg"
+                            alt="Hurco CNC machining centre in the Pro CADCAM Services facility">
+                    </div>
+                    <figcaption class="machine-caption"><span>HURCO / CNC VMC</span><span>DUAL-SCREEN WINMAX CONTROL</span></figcaption>
+                </figure>
+            </div>
+        </section>
+        <section class="equipment-gallery">
+            <div class="container">
+                <figure class="gallery-card">
+                    <div class="media-bar"><span>TOOLROOM · CNC &amp; EDM</span><span>CORE &amp; CAVITY PRECISION</span></div>
+                    <img src="assets/images/content/injection-mold-pro.jpg" alt="Precision CNC-machined hardened steel injection mold halves">
+                    <figcaption>CNC machining &amp; precision mold tooling capability</figcaption>
+                </figure>
+                <figure class="gallery-card">
+                    <div class="media-bar"><span>MOLDING · 140T × 2 &amp; 180T × 1</span><span>PART PRODUCTION</span></div>
+                    <img src="assets/images/content/injection-molding-pro.jpg" alt="Injection molded engineering polymer components and press platen">
+                    <figcaption>Injection molding capacity — 140T × 2 and 180T × 1</figcaption>
+                </figure>
             </div>
         </section>
         <section class="section section--dark control-features">
             <div class="container">
-                <div class="section-heading">
-                    <p class="section-kicker">03 / Surface intelligence</p>
+                <div class="section-heading infra-dark-head">
+                    <div class="infra-kicker-col">
+                        <p class="section-kicker">03 / Surface intelligence</p>
+                        <p class="infra-meta infra-meta--dark">WinMax® Motion Control</p>
+                    </div>
                     <h2>Precision is not<br><em>just a measurement.</em></h2>
                 </div>
                 <div class="two-card-grid">
-                    <article><span>01</span>
+                    <article class="control-card">
+                        <div class="control-top">
+                            <span class="control-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 16c3-7 6-7 9 0s6 7 9 0"></path>
+                                    <path d="M3 8h18"></path>
+                                </svg>
+                            </span>
+                            <span class="control-num">01</span>
+                        </div>
                         <h3>UltiMotion</h3>
                         <p>A dynamic motion-control approach that evaluates toolpaths ahead of time to minimise
                             vibration through complex geometry.</p>
+                        <span class="control-foot">Look-ahead path optimization</span>
                     </article>
-                    <article><span>02</span>
+                    <article class="control-card">
+                        <div class="control-top">
+                            <span class="control-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="5" width="18" height="14"></rect>
+                                    <path d="M7 14l3-4 3 3 4-5"></path>
+                                </svg>
+                            </span>
+                            <span class="control-num">02</span>
+                        </div>
                         <h3>Surface finish quality</h3>
                         <p>Control settings that prioritise finish quality across servo, cornering, acceleration and
                             jerk behaviour for smoother cavities.</p>
+                        <span class="control-foot">Servo &amp; cornering control</span>
                     </article>
                 </div>
             </div>

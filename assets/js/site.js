@@ -2,16 +2,18 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-year]').forEach(year => { year.textContent = new Date().getFullYear(); });
 
   const nav = document.querySelector('.site-nav');
-  const isServices = location.pathname.endsWith('/services.html');
-
-
-
-
-
   if (nav && !nav.querySelector('a[href="portfolio.html"]')) nav.querySelector('a[href="infrastructure.html"]')?.insertAdjacentHTML('beforebegin', '<a href="portfolio.html">Portfolio</a>');
-
   const servicesLink = nav?.querySelector('a[href="services.html"]');
-  if (servicesLink && !nav.querySelector('.nav-dropdown')) servicesLink.outerHTML = `<details class="nav-dropdown${isServices ? ' is-active' : ''}"><summary>Services <span aria-hidden="true">⌄</span></summary><div class="dropdown-menu"><a href="services.html#molds">Plastic Injection Mold Making</a><a href="services.html#molding">Plastic Injection Molding</a><a href="services.html#rapid">Soft / Pilot / Rapid Tooling with Part Production</a><a href="services.html#components">Precision Components &amp; Assemblies</a></div></details>`;
+  const isServices = servicesLink?.classList.contains('active') || location.pathname.endsWith('services.html');
+  if (servicesLink && !nav.querySelector('.nav-dropdown')) {
+    servicesLink.outerHTML = `<details class="nav-dropdown${isServices ? ' is-active' : ''}"><summary>Services <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg></summary><div class="dropdown-menu"><a class="dropdown-overview" href="services.html"><span>All Services</span><em>↗</em></a><a href="services.html#design"><small>01</small><span>Product Design &amp; Development</span></a><a href="services.html#molds"><small>02</small><span>Plastic Injection Mold Making</span></a><a href="services.html#molding"><small>03</small><span>Plastic Injection Molding</span></a><a href="services.html#rapid"><small>04</small><span>Rapid / Soft / Pilot Tooling</span></a><a href="services.html#components"><small>05</small><span>Precision Components &amp; Assemblies</span></a></div></details>`;
+    const dropdown = nav.querySelector('.nav-dropdown');
+    if (dropdown) {
+      document.addEventListener('click', e => { if (!dropdown.contains(e.target)) dropdown.removeAttribute('open'); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') dropdown.removeAttribute('open'); });
+      dropdown.querySelectorAll('a').forEach(a => a.addEventListener('click', () => dropdown.removeAttribute('open')));
+    }
+  }
 
   document.querySelectorAll('a[href="tel:+919820079110"]').forEach(phone => {
     if (!phone.parentElement.querySelector('a[href="tel:+918779535340"]')) phone.insertAdjacentHTML('afterend', '<a href="tel:+918779535340">+91 87795 35340</a>');  });
@@ -24,14 +26,12 @@ document.addEventListener('DOMContentLoaded', () => {
     if (section && !section.querySelector('.service-media')) section.insertAdjacentHTML('beforeend', `<figure class="service-media"><img src="${image}" alt="${alt}"><figcaption>${caption}</figcaption></figure>`);
     return section;
   };
-  const molds = addMedia('#molds', 'assets/images/content/injection-mold.jpeg', 'Precision injection mold', 'Precision injection mold making');
-  addMedia('#rapid', 'assets/images/content/molded-part.jpeg', 'Molded production part', 'Tooling with part production');
-  addMedia('#components', 'assets/images/content/precision-assembly.jpeg', 'Precision machined component', 'Precision components and assemblies');
-  const moldImage = document.querySelector('#molds .service-media img');
-  if (moldImage) moldImage.src = 'assets/images/showcase/molds/cam-tools-01.jpg';
+  const molds = addMedia('#molds', 'assets/images/content/injection-mold-pro.jpg', 'Precision injection mold', 'Precision injection mold making');
+  addMedia('#rapid', 'assets/images/content/rapid-tooling-pro.jpg', 'Rapid pilot tooling and molded samples', 'Tooling with part production');
+  addMedia('#components', 'assets/images/showcase/components/heatsink.jpg', 'Precision machined component', 'Precision components and assemblies');
   const componentImage = document.querySelector('#components .service-media img');
   if (componentImage) componentImage.src = 'assets/images/showcase/components/heatsink.jpg';
-  if (molds && !document.querySelector('#molding')) molds.insertAdjacentHTML('afterend', '<article id="molding" class="service-detail"><span class="detail-number">03</span><div><p class="eyebrow">Part production</p><h2>Plastic injection molding</h2></div><div><p>Production-ready molded parts for validated designs, from short pilot runs through repeat production. Our molding capability stays closely connected to the tooling team for faster problem solving.</p><ul class="check-list"><li>140T × 2 and 180T injection molding machines</li><li>Controlled production support and part inspection</li><li>Practical handover from mold trial to molded component</li></ul></div><figure class="service-media service-media--capacity"><img src="assets/images/content/molded-part.jpeg" alt="Injection molded component"><figcaption>Injection-molded part production</figcaption></figure></article>');
+  if (molds && !document.querySelector('#molding')) molds.insertAdjacentHTML('afterend', '<article id="molding" class="service-detail service-detail--lead"><span class="detail-number">03</span><div><p class="section-kicker">Part production</p><h2>Plastic injection<br><em>molding.</em></h2></div><div><p>Production-ready molded parts for validated designs, from short pilot runs through repeat production. Our molding capability stays closely connected to the tooling team for faster problem solving.</p><ul class="check-list"><li>140T × 2 and 180T injection molding machines</li><li>Controlled production support and part inspection</li><li>Practical handover from mold trial to molded component</li></ul></div><figure class="service-media service-media--design"><div class="media-bar"><span>03 / PART PRODUCTION</span><span>140T × 2 · 180T × 1 PRESSES</span></div><img src="assets/images/content/injection-molding-pro.jpg" alt="Injection molded engineering polymer components"><figcaption>Production-ready injection-molded components across engineering resins</figcaption></figure></article>');
 
   const machinePhoto = document.querySelector('.machine-image img');
   if (machinePhoto) { machinePhoto.src = 'assets/images/content/cnc-machine.jpg'; machinePhoto.alt = 'Hurco CNC machining centre in the Pro CADCAM Services facility'; }
