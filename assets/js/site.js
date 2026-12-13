@@ -29,8 +29,84 @@ document.addEventListener('DOMContentLoaded', () => {
   const molds = addMedia('#molds', 'assets/images/content/injection-mold-pro.jpg', 'Precision injection mold', 'Precision injection mold making');
   addMedia('#rapid', 'assets/images/content/rapid-tooling-pro.jpg', 'Rapid pilot tooling and molded samples', 'Tooling with part production');
   addMedia('#components', 'assets/images/showcase/components/heatsink.jpg', 'Precision machined component', 'Precision components and assemblies');
-  const componentImage = document.querySelector('#components .service-media img');
+  const componentImage = document.querySelector('#components .service-media:not([data-carousel]) img');
   if (componentImage) componentImage.src = 'assets/images/showcase/components/heatsink.jpg';
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-carousel]').forEach((carousel, carouselIdx) => {
+    const track = carousel.querySelector('[data-carousel-track]');
+    const slides = track ? Array.from(track.children) : [];
+    const prevBtn = carousel.querySelector('[data-carousel-prev]');
+    const nextBtn = carousel.querySelector('[data-carousel-next]');
+    const dotsWrap = carousel.querySelector('[data-carousel-dots]');
+    const captionEl = carousel.querySelector('[data-carousel-caption]');
+    const counterEl = carousel.querySelector('[data-carousel-counter]');
+    if (!track || slides.length < 2) return;
+
+    let current = 0;
+    let timer = null;
+    const total = slides.length;
+    const pad = n => String(n).padStart(2, '0');
+
+    const dots = slides.map((_, idx) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'carousel-dot';
+      dot.setAttribute('role', 'tab');
+      dot.setAttribute('aria-label', `Show slide ${idx + 1} of ${total}`);
+      dot.addEventListener('click', () => { goTo(idx); resetTimer(); });
+      dotsWrap?.appendChild(dot);
+      return dot;
+    });
+
+    const goTo = idx => {
+      current = (idx + total) % total;
+      track.style.transform = `translate3d(-${current * 100}%, 0, 0)`;
+      if (captionEl) captionEl.textContent = slides[current].dataset.caption || '';
+      if (counterEl) counterEl.textContent = `${pad(current + 1)} / ${pad(total)}`;
+      dots.forEach((dot, i) => {
+        const active = i === current;
+        dot.classList.toggle('is-active', active);
+        dot.setAttribute('aria-selected', String(active));
+      });
+    };
+
+    const startTimer = () => {
+      if (prefersReducedMotion || timer) return;
+      timer = setInterval(() => goTo(current + 1), 4000);
+    };
+    const stopTimer = () => {
+      if (!timer) return;
+      clearInterval(timer);
+      timer = null;
+    };
+    const resetTimer = () => { stopTimer(); startTimer(); };
+
+    prevBtn?.addEventListener('click', () => { goTo(current - 1); resetTimer(); });
+    nextBtn?.addEventListener('click', () => { goTo(current + 1); resetTimer(); });
+
+    carousel.addEventListener('mouseenter', stopTimer);
+    carousel.addEventListener('mouseleave', startTimer);
+    carousel.addEventListener('focusin', stopTimer);
+    carousel.addEventListener('focusout', e => { if (!carousel.contains(e.relatedTarget)) startTimer(); });
+
+    carousel.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(current - 1); resetTimer(); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); goTo(current + 1); resetTimer(); }
+    });
+
+    let touchStartX = null;
+    track.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', e => {
+      if (touchStartX === null) return;
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      touchStartX = null;
+      if (Math.abs(dx) > 40) { goTo(current + (dx < 0 ? 1 : -1)); resetTimer(); }
+    }, { passive: true });
+
+    goTo(0);
+    setTimeout(startTimer, carouselIdx * 650);
+  });
   if (molds && !document.querySelector('#molding')) molds.insertAdjacentHTML('afterend', '<article id="molding" class="service-detail service-detail--lead"><span class="detail-number">03</span><div><p class="section-kicker">Part production</p><h2>Plastic injection<br><em>molding.</em></h2></div><div><p>Production-ready molded parts for validated designs, from short pilot runs through repeat production. Our molding capability stays closely connected to the tooling team for faster problem solving.</p><ul class="check-list"><li>140T × 2 and 180T injection molding machines</li><li>Controlled production support and part inspection</li><li>Practical handover from mold trial to molded component</li></ul></div><figure class="service-media service-media--design"><div class="media-bar"><span>03 / PART PRODUCTION</span><span>140T × 2 · 180T × 1 PRESSES</span></div><img src="assets/images/content/injection-molding-pro.jpg" alt="Injection molded engineering polymer components"><figcaption>Production-ready injection-molded components across engineering resins</figcaption></figure></article>');
 
   const machinePhoto = document.querySelector('.machine-image img');
