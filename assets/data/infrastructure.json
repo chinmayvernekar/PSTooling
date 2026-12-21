@@ -1,0 +1,158 @@
+{
+  "heroImage": "assets/images/content/infra-hero.jpg",
+  "heroEyebrow": "Shop-floor capability",
+  "heroHeadlinePrefix": "Capacity with",
+  "heroHeadlineAccent": "control.",
+  "heroSubtitle": "Machines selected for precision, paired with a workflow built for dependable delivery.",
+  "introKicker": "01 / Equipment",
+  "introMeta": "In-House Toolroom · Mumbai",
+  "introHeadlinePrefix": "Capability that starts",
+  "introHeadlineAccent": "on the shop floor.",
+  "introCopy": "Our CNC, EDM and support equipment gives the team the flexibility to tackle precise cavity work, complex components and larger stock removal in-house.",
+  "metrics": [
+    {
+      "label": "Peak spindle",
+      "value": "20,000 RPM",
+      "subtext": "High-speed contouring"
+    },
+    {
+      "label": "Max travel",
+      "value": "1,100 × 650 mm",
+      "subtext": "Cosmos CVM1160 envelope"
+    },
+    {
+      "label": "EDM & CNC",
+      "value": "5 Machines",
+      "subtext": "Hurco, Cosmos, Electronica & Vinpak"
+    },
+    {
+      "label": "Molding presses",
+      "value": "140T – 200T",
+      "subtext": "3 Precimold injection units"
+    }
+  ],
+  "tableBarLeft": "EQUIPMENT SCHEDULE · IN-HOUSE CAPACITY",
+  "tableBarRight": "7 CORE PRODUCTION UNITS",
+  "equipmentRows": [
+    {
+      "machine": "Hurco VMX4",
+      "make": "Hurco",
+      "travel": "610 × 510 × 610",
+      "tableSize": "738 × 510",
+      "spindle": "12,000 RPM",
+      "qty": "1",
+      "application": "High-speed, high-torque cavity milling"
+    },
+    {
+      "machine": "Hurco VM10 / VM10i",
+      "make": "Hurco",
+      "travel": "660 × 406 × 508",
+      "tableSize": "762 × 406",
+      "spindle": "10,000–20,000 RPM",
+      "qty": "1",
+      "application": "Precision machining & high-speed contouring"
+    },
+    {
+      "machine": "Cosmos CVM1160",
+      "make": "Cosmos",
+      "travel": "1,100 × 650 × 600",
+      "tableSize": "1,250 × 600",
+      "spindle": "8,000 RPM",
+      "qty": "1",
+      "application": "Large-scale heavy stock removal"
+    },
+    {
+      "machine": "Spark EDM",
+      "make": "Electronica",
+      "travel": "300 × 400 × 500",
+      "tableSize": "300 × 400",
+      "spindle": "—",
+      "qty": "1",
+      "application": "Spark erosion for sharp internal geometry"
+    },
+    {
+      "machine": "EDM",
+      "make": "Vinpak",
+      "travel": "400 × 400 × 550",
+      "tableSize": "400 × 400",
+      "spindle": "—",
+      "qty": "1",
+      "application": "Spark erosion for sharp internal geometry"
+    },
+    {
+      "machine": "Precimold 140T",
+      "make": "Precimold",
+      "travel": "—",
+      "tableSize": "—",
+      "spindle": "—",
+      "qty": "2 nos",
+      "application": "Injection molding"
+    },
+    {
+      "machine": "Precimold 180T",
+      "make": "Precimold",
+      "travel": "—",
+      "tableSize": "—",
+      "spindle": "—",
+      "qty": "1 no",
+      "application": "Injection molding"
+    }
+  ],
+  "supportEquipment": [
+    "Surface grinding",
+    "Radial drilling",
+    "2 × bench drills",
+    "ACE 500 CNC lathe",
+    "140T × 2 and 180T injection molding machines"
+  ],
+  "controlKicker": "02 / Control systems",
+  "controlHeadlinePrefix": "Toolpaths are only as good as their",
+  "controlHeadlineAccent": "execution.",
+  "controlCopy": "The Hurco WinMax control platform supports both conversational programming and complex CAM-generated G-code. Native solid-model import helps the operator work directly with part geometry at the machine.",
+  "controlPills": [
+    "Conversational + NC",
+    "Solid-Model Import"
+  ],
+  "machineBarLeft": "02 / CNC PLATFORM",
+  "machineBarRight": "HURCO VMX24i · WINMAX®",
+  "machineImage": "assets/images/content/cnc-machine.jpg",
+  "machineImageAlt": "Hurco CNC machining centre in the Pro CADCAM Services facility",
+  "machineCaptionLeft": "HURCO / CNC VMC",
+  "machineCaptionRight": "DUAL-SCREEN WINMAX CONTROL",
+  "galleryCards": [
+    {
+      "barLeft": "TOOLROOM · CNC & EDM",
+      "barRight": "CORE & CAVITY PRECISION",
+      "image": "assets/images/content/injection-mold-pro.jpg",
+      "alt": "Precision CNC-machined hardened steel injection mold halves",
+      "caption": "CNC machining & precision mold tooling capability"
+    },
+    {
+      "barLeft": "MOLDING · 140T × 2 & 180T × 1",
+      "barRight": "PART PRODUCTION",
+      "image": "assets/images/content/injection-molding-pro.jpg",
+      "alt": "Injection molded engineering polymer components and press platen",
+      "caption": "Injection molding capacity — 140T × 2 and 180T × 1"
+    }
+  ],
+  "surfaceKicker": "03 / Surface intelligence",
+  "surfaceMeta": "WinMax® Motion Control",
+  "surfaceHeadlinePrefix": "Precision is not",
+  "surfaceHeadlineAccent": "just a measurement.",
+  "surfaceCards": [
+    {
+      "number": "01",
+      "title": "UltiMotion",
+      "description": "A dynamic motion-control approach that evaluates toolpaths ahead of time to minimise vibration through complex geometry.",
+      "foot": "Look-ahead path optimization"
+    },
+    {
+      "number": "02",
+      "title": "Surface finish quality",
+      "description": "Control settings that prioritise finish quality across servo, cornering, acceleration and jerk behaviour for smoother cavities.",
+      "foot": "Servo & cornering control"
+    }
+  ],
+  "ctaText": "Send us the part, tool or production challenge.",
+  "ctaButtonLabel": "Talk to our team"
+}

@@ -1,0 +1,110 @@
+{
+  "heroEyebrow": "Precision engineering · Mumbai, India",
+  "heroHeadlinePrefix": "Ideas engineered into",
+  "heroHeadlineAccent": "reality.",
+  "heroCopy": "From the first CAD concept to precision tooling and production-ready parts, PS Toolings brings the entire manufacturing journey under one roof.",
+  "heroImage": "assets/images/content/home-hero.jpg",
+  "heroVisualLabel": "CNC / TOOLING / COMPONENTS",
+  "heroBadgeNumber": "01",
+  "heroBadgeText": "Design to production",
+  "heroMetrics": [
+    {
+      "value": "2006",
+      "label": "Engineering roots"
+    },
+    {
+      "value": "7–15",
+      "label": "Days for typical rapid tools"
+    },
+    {
+      "value": "5-Axis",
+      "label": "CAM programming capability"
+    }
+  ],
+  "capKicker": "01 / Capability stack",
+  "capMeta": "Design · Tooling · Production",
+  "capHeadlinePrefix": "One engineering partner.",
+  "capHeadlineAccent": "Every critical step.",
+  "capIntro": "We eliminate handoffs between design, toolroom and manufacturing—so your ideas reach the market with fewer compromises and more control.",
+  "capabilityCards": [
+    {
+      "number": "01",
+      "title": "Product design & development",
+      "description": "Research-led concept development, CAD, prototypes and DFM thinking.",
+      "link": "services.html#design"
+    },
+    {
+      "number": "02",
+      "title": "Injection mold making",
+      "description": "Precision mold engineering, new builds, modifications and recovery.",
+      "link": "services.html#molds"
+    },
+    {
+      "number": "03",
+      "title": "Rapid pilot tooling",
+      "description": "Fast, practical tooling for testing, early production and market entry.",
+      "link": "services.html#rapid"
+    },
+    {
+      "number": "04",
+      "title": "Precision components",
+      "description": "CNC milled, turned and molded parts in demanding materials.",
+      "link": "services.html#components"
+    }
+  ],
+  "statementKicker": "Imagine / Think / Create",
+  "statementHeadlinePrefix": "Not a machine shop.",
+  "statementHeadlineAccent": "A problem-solving toolroom.",
+  "statementCopy": "PS Toolings works at the intersection of design intent and manufacturing reality. Our shop-floor knowledge means complex ideas are engineered for the way they will actually be made.",
+  "statementButtonLabel": "Meet PS Toolings",
+  "workflowKicker": "02 / Our method",
+  "workflowMeta": "5-Stage Engineering Loop",
+  "workflowHeadlinePrefix": "Built around the",
+  "workflowHeadlineAccent": "real-world use case.",
+  "workflowSteps": [
+    {
+      "number": "01",
+      "title": "Empathise",
+      "description": "Understand the operational environment and user challenge.",
+      "foot": "Discovery"
+    },
+    {
+      "number": "02",
+      "title": "Define",
+      "description": "Set requirements, tolerances and material constraints.",
+      "foot": "Specification"
+    },
+    {
+      "number": "03",
+      "title": "Ideate",
+      "description": "Explore CAD-led concepts and practical solutions.",
+      "foot": "CAD Concepts"
+    },
+    {
+      "number": "04",
+      "title": "Prototype",
+      "description": "Build iterations for form, fit and process validation.",
+      "foot": "Iteration"
+    },
+    {
+      "number": "05",
+      "title": "Test",
+      "description": "Validate for performance, manufacture and market.",
+      "foot": "Validation"
+    }
+  ],
+  "proofImage": "assets/images/content/home-proof.jpg",
+  "proofImageAlt": "Precision-machined component",
+  "proofTag": "PS / 2026",
+  "proofKicker": "03 / Built for critical work",
+  "proofHeadlinePrefix": "When replacement is not an",
+  "proofHeadlineAccent": "option.",
+  "proofCopy": "We machine precision components and develop indigenous spares for engineering, FMCG, defence and aerospace applications—shortening downtime and replacing long import cycles.",
+  "proofBullets": [
+    "Aluminium, special alloys, stainless steel, titanium & Inconel",
+    "Engineering plastics including Delrin, Teflon, PVC & nylon",
+    "Samples or drawings transformed into production-ready parts"
+  ],
+  "ctaText": "Have a part, tool or product in mind?",
+  "ctaButtonLabel": "Let’s engineer it"
+}

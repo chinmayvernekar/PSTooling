@@ -1,0 +1,213 @@
+{
+  "heroEyebrow": "Engineering capabilities",
+  "heroHeadlinePrefix": "From a blank screen to a",
+  "heroHeadlineAccent": "finished part.",
+  "heroSubtitle": "A connected service stack for teams that need to move with certainty.",
+  "heroVisualBarLeft": "01 / WORKFLOW",
+  "heroVisualBarRight": "EMPATHISE → TEST",
+  "heroVisualImage": "assets/images/content/services-workflow.gif",
+  "sections": [
+    {
+      "anchorId": "design",
+      "number": "01",
+      "title": "Product design & development",
+      "headlinePrefix": "Imagine. Think.",
+      "headlineAccent": "Create.",
+      "description": "We turn a concept or idea into an efficient, manufacturable product. The work begins with the end user and moves through design definition, ideation, prototype development and testing.",
+      "bullets": [
+        "Concept development and product design",
+        "3D modelling, 2D drafting and reverse engineering",
+        "Design for manufacture, prototypes and validation"
+      ],
+      "barLeft": "01 / DESIGN → PROTOTYPE",
+      "barRight": "CAD · DFM · REVERSE ENGINEERING",
+      "slides": [
+        {
+          "image": "assets/images/content/product-design.jpg",
+          "alt": "Isometric CAD wireframe transitioning into a CNC-machined aluminum enclosure prototype, mold insert, and vernier calipers",
+          "caption": "Concept ideation, 3D CAD modelling and manufacturable prototype validation"
+        },
+        {
+          "image": "assets/images/showcase/general-engineering/blower.jpg",
+          "alt": "3D CAD assembly of an industrial blower housing",
+          "caption": "Industrial blower housing 3D CAD assembly and airflow geometry"
+        },
+        {
+          "image": "assets/images/showcase/white-goods/front-body-cabinet.jpg",
+          "alt": "3D CAD model of an appliance front body cabinet",
+          "caption": "Thin-wall appliance enclosure design engineered for moldability"
+        },
+        {
+          "image": "assets/images/showcase/electrical/eolr.jpg",
+          "alt": "3D CAD model of an electrical enclosure assembly",
+          "caption": "Multi-feature electrical housing CAD design and rib engineering"
+        }
+      ]
+    },
+    {
+      "anchorId": "molds",
+      "number": "02",
+      "title": "Plastic injection mold making",
+      "headlinePrefix": "Art meets",
+      "headlineAccent": "repeatability.",
+      "description": "Precision molds engineered for the actual production environment. We support new builds, modification work, troubleshooting and recovery of tooling issues.",
+      "bullets": [
+        "CAD/CAM, CNC, EDM and inspection-led workflow",
+        "Complex mold engineering and production troubleshooting",
+        "Plastic molded components across a variety of resins"
+      ],
+      "barLeft": "02 / TOOLROOM ENGINEERING",
+      "barRight": "CAD/CAM · CNC · EDM · INSPECTION",
+      "slides": [
+        {
+          "image": "assets/images/content/injection-mold-pro.jpg",
+          "alt": "Precision CNC-machined hardened tool-steel core and cavity injection mold halves",
+          "caption": "Precision core and cavity mold engineering for repeatable production"
+        },
+        {
+          "image": "assets/images/showcase/molds/cam-tools-01.jpg",
+          "alt": "3D CAD injection mold base assembly",
+          "caption": "3D core & cavity mold base CAD assembly with cooling and ejection"
+        },
+        {
+          "image": "assets/images/content/injection-mold.jpeg",
+          "alt": "Hardened steel multi-cavity injection mold plate",
+          "caption": "Multi-cavity hardened tool-steel mold assembly with threaded cores"
+        },
+        {
+          "image": "assets/images/showcase/molds/lens-insert.jpg",
+          "alt": "Precision machined optical reflector mold insert",
+          "caption": "Precision-machined optical lens mold insert detail"
+        }
+      ]
+    },
+    {
+      "anchorId": "molding",
+      "number": "03",
+      "title": "Part production",
+      "headlinePrefix": "Plastic injection",
+      "headlineAccent": "molding.",
+      "description": "Production-ready molded parts for validated designs, from short pilot runs through repeat production. Our molding capability stays closely connected to the tooling team for faster problem solving.",
+      "bullets": [
+        "140T × 2 and 180T injection molding machines",
+        "Controlled production support and part inspection",
+        "Practical handover from mold trial to molded component"
+      ],
+      "barLeft": "03 / PART PRODUCTION",
+      "barRight": "140T × 2 · 180T × 1 PRESSES",
+      "slides": [
+        {
+          "image": "assets/images/content/injection-molding-pro.jpg",
+          "alt": "Injection molded engineering polymer housings and helical POM gears in front of a clamping press",
+          "caption": "Production-ready injection-molded components across engineering resins"
+        },
+        {
+          "image": "assets/images/showcase/white-goods/toweldispenser.jpg",
+          "alt": "Injection molded white ABS towel dispenser housing",
+          "caption": "Gloss-finished ABS appliance housing molded and supplied to spec"
+        },
+        {
+          "image": "assets/images/content/molded-part.jpeg",
+          "alt": "Precision injection molded blue polymer caps",
+          "caption": "High-volume precision-threaded polymer closures"
+        },
+        {
+          "image": "assets/images/portfolio/image40.jpeg",
+          "alt": "Injection molded chair back with in-mold labelling",
+          "caption": "Two-tone and in-mold labelled precision furniture component"
+        }
+      ]
+    },
+    {
+      "anchorId": "rapid",
+      "number": "04",
+      "title": "Rapid / soft / pilot tooling",
+      "headlinePrefix": "Test fast.",
+      "headlineAccent": "Launch smarter.",
+      "description": "When time-to-market is critical, rapid tools help prove functionality, manufacturability, reliability and color selection before a large tooling commitment.",
+      "bullets": [
+        "Typical 100 × 100 mm tools in 7–15 days",
+        "Soft tooling up to 500 × 500 × 200 mm in around 30 days",
+        "Pilot tooling in P20, 1.2311 or 1.2738 for initial production lots"
+      ],
+      "barLeft": "04 / RAPID → PILOT",
+      "barRight": "P20 · 1.2311 · 1.2738 TOOLING",
+      "slides": [
+        {
+          "image": "assets/images/content/rapid-tooling-pro.jpg",
+          "alt": "Compact precision rapid pilot mold insert block alongside molded polymer color validation swatches",
+          "caption": "Rapid modular tooling with molded test parts and resin color validation"
+        },
+        {
+          "image": "assets/images/portfolio/image28.jpeg",
+          "alt": "CNC machined LH and RH family tool cavity block",
+          "caption": "Rapid LH + RH family tool insert geometry for pilot runs"
+        },
+        {
+          "image": "assets/images/content/precision-assembly.jpeg",
+          "alt": "Precision machined multi-cavity pilot mold plate",
+          "caption": "Multi-cavity CNC-machined pilot mold plate for fast validation"
+        },
+        {
+          "image": "assets/images/showcase/general-engineering/top-bottom-casing.jpg",
+          "alt": "3D CAD top and bottom enclosure casing design",
+          "caption": "Top and bottom pilot enclosure parts validated before full production"
+        }
+      ]
+    },
+    {
+      "anchorId": "components",
+      "number": "05",
+      "title": "Precision / molded components",
+      "headlinePrefix": "Built to keep",
+      "headlineAccent": "operations moving.",
+      "description": "We manufacture CNC-milled, CNC-turned and injection-molded components for defence, aerospace, engineering and machine applications. Existing samples and drawings become reliable local parts.",
+      "bullets": [
+        "Aluminium, alloy steels, titanium, Inconel, brass & bronze",
+        "Delrin, Teflon, PVC, nylon and silicone elastomers",
+        "Machine spares including POM gears and swash plates"
+      ],
+      "barLeft": "05 / PRECISION COMPONENTS",
+      "barRight": "CNC MILLED · TURNED · MOLDED",
+      "slides": [
+        {
+          "image": "assets/images/showcase/components/heatsink.jpg",
+          "alt": "Precision CNC-machined aluminium finned heatsink",
+          "caption": "CNC-machined aluminium heatsink for thermal management"
+        },
+        {
+          "image": "assets/images/showcase/components/biscuit-shaft.jpg",
+          "alt": "CNC machined helical stainless steel shaft",
+          "caption": "Multi-axis CNC-machined stainless helical industrial shaft"
+        },
+        {
+          "image": "assets/images/showcase/components/swashset.jpg",
+          "alt": "Precision machined industrial swash plate assemblies",
+          "caption": "Precision-machined metal and elastomer swash plate assemblies"
+        },
+        {
+          "image": "assets/images/showcase/components/lobes-biscuits.jpg",
+          "alt": "CNC milled splined stainless steel rotary lobes",
+          "caption": "Custom CNC-milled rotary lobes and splined machine spares"
+        }
+      ]
+    }
+  ],
+  "resultsKicker": "Engineering that answers practical pressure",
+  "resultsStats": [
+    {
+      "value": "30 days",
+      "label": "For substantial soft tools"
+    },
+    {
+      "value": "500 mm",
+      "label": "Square rapid-tool footprint"
+    },
+    {
+      "value": "∞",
+      "label": "Ideas worth making"
+    }
+  ],
+  "ctaText": "Your brief can start with a sketch, sample or CAD file.",
+  "ctaButtonLabel": "Request a quote"
+}

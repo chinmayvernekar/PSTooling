@@ -1,0 +1,77 @@
+{
+  "heroImage": "assets/images/content/materials-hero.jpg",
+  "heroEyebrow": "Technical resource",
+  "heroHeadlinePrefix": "Choose material with",
+  "heroHeadlineAccent": "intent.",
+  "heroSubtitle": "A practical comparison of commonly used pre-hardened mold steels.",
+  "introKicker": "P20 family / overview",
+  "introHeadlinePrefix": "Steel selection shapes",
+  "introHeadlineAccent": "every downstream result.",
+  "introCopy": "Cooling efficiency, service life, dimensional accuracy and surface finish all begin with the right base material. We specify tooling steel around your part, resin, cavity geometry and production plan.",
+  "tableBarLeft": "MOLD STEEL COMPARISON · P20 SERIES",
+  "tableBarRight": "DIN 1.2311 · 1.2312 · 1.2738",
+  "comparisonRows": [
+    {
+      "property": "Key alloying element",
+      "din12311": "Cr-Mo",
+      "din12312": "Cr-Mo + sulfur",
+      "din12738": "Cr-Mo + nickel"
+    },
+    {
+      "property": "Pre-hardened state",
+      "din12311": "28–32 HRC",
+      "din12312": "28–32 HRC",
+      "din12738": "30–38 HRC"
+    },
+    {
+      "property": "Machinability",
+      "din12311": "Good",
+      "din12312": "Excellent",
+      "din12738": "Good, slightly slower"
+    },
+    {
+      "property": "Polishability",
+      "din12311": "Good",
+      "din12312": "Poor",
+      "din12738": "Excellent"
+    },
+    {
+      "property": "Weldability",
+      "din12311": "Good",
+      "din12312": "Very poor",
+      "din12738": "Good"
+    },
+    {
+      "property": "Through-hardness size",
+      "din12311": "Up to 400 × 300 mm",
+      "din12312": "Up to 400 × 300 mm",
+      "din12738": "Up to 600 × 500 mm"
+    },
+    {
+      "property": "Thermal conductivity",
+      "din12311": "~30 W/(m·K)",
+      "din12312": "~30 W/(m·K)",
+      "din12738": "20–24 W/(m·K)"
+    }
+  ],
+  "cardsKicker": "Material in context",
+  "materialCards": [
+    {
+      "grade": "DIN 1.2312 · P20 + S",
+      "title": "Optimised for material removal",
+      "description": "Higher sulphur promotes easy, self-breaking chips and fast machining. It is most useful where speed matters more than cosmetic cavity finish; sulphide inclusions reduce polishability and make welding repairs more difficult.",
+      "tag": "High machinability · Fast roughing"
+    },
+    {
+      "grade": "DIN 1.2738 · P20 + Ni",
+      "title": "Built for high-fidelity molding",
+      "description": "Nickel improves through-hardening, polishability and dimensional stability in larger blocks. It is a strong choice when part finish, abrasive materials or longer mold life demand more from the steel.",
+      "tag": "High polish · Deep through-hardness"
+    }
+  ],
+  "calloutKicker": "Specify with confidence",
+  "calloutHeadlinePrefix": "The best mold steel is the one that",
+  "calloutHeadlineAccent": "matches the production reality.",
+  "calloutCopy": "Let’s evaluate resin, part geometry, surface target, cycle expectation and tool-life requirements together—before material decisions become costly changes.",
+  "calloutButtonLabel": "Discuss your tooling"
+}

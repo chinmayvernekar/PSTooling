@@ -1,0 +1,825 @@
+media:
+  - name: images
+    label: Website Images
+    input: assets/images
+    output: assets/images
+    categories: [image]
+    extensions: [jpg, jpeg, png, webp, gif, svg]
+
+content:
+  - name: settings
+    label: Global Brand & Contact Settings
+    type: file
+    path: assets/data/settings.json
+    fields:
+      - name: logo
+        label: Brand Logo
+        type: image
+        options:
+          media: images
+      - name: brandTitle
+        label: Company Name (Line 1)
+        type: string
+        required: true
+      - name: brandSub
+        label: Division Name (Line 2)
+        type: string
+      - name: brandTagline
+        label: Tagline (Line 3)
+        type: string
+      - name: headerCtaLabel
+        label: Header Button Text
+        type: string
+      - name: email
+        label: Primary Email
+        type: string
+        required: true
+      - name: phones
+        label: Phone Numbers
+        type: string
+        list: true
+      - name: address
+        label: Workshop Address
+        type: text
+      - name: copyrightText
+        label: Footer Copyright Text
+        type: string
+
+  - name: home
+    label: Home Page
+    type: file
+    path: assets/data/home.json
+    fields:
+      - name: heroEyebrow
+        label: Hero Eyebrow
+        type: string
+      - name: heroHeadlinePrefix
+        label: Hero Headline (White Part)
+        type: string
+      - name: heroHeadlineAccent
+        label: Hero Headline (Teal Highlight)
+        type: string
+      - name: heroCopy
+        label: Hero Description
+        type: text
+      - name: heroImage
+        label: Hero Feature Image
+        type: image
+        options:
+          media: images
+      - name: heroVisualLabel
+        label: Hero Vertical Tag
+        type: string
+      - name: heroBadgeNumber
+        label: Hero Badge Number
+        type: string
+      - name: heroBadgeText
+        label: Hero Badge Text
+        type: string
+      - name: heroMetrics
+        label: Hero Highlight Metrics
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: Value
+            type: string
+          - name: label
+            label: Label
+            type: string
+      - name: capKicker
+        label: Capability Section Kicker
+        type: string
+      - name: capMeta
+        label: Capability Sub-label
+        type: string
+      - name: capHeadlinePrefix
+        label: Capability Heading (Dark)
+        type: string
+      - name: capHeadlineAccent
+        label: Capability Heading (Teal)
+        type: string
+      - name: capIntro
+        label: Capability Intro
+        type: text
+      - name: capabilityCards
+        label: Capability Cards
+        type: object
+        list: true
+        fields:
+          - name: number
+            label: Number
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: link
+            label: Target Link
+            type: string
+      - name: statementKicker
+        label: Statement Kicker
+        type: string
+      - name: statementHeadlinePrefix
+        label: Statement Heading (White)
+        type: string
+      - name: statementHeadlineAccent
+        label: Statement Heading (Teal)
+        type: string
+      - name: statementCopy
+        label: Statement Copy
+        type: text
+      - name: statementButtonLabel
+        label: Statement Button Label
+        type: string
+      - name: workflowKicker
+        label: Workflow Kicker
+        type: string
+      - name: workflowMeta
+        label: Workflow Meta
+        type: string
+      - name: workflowHeadlinePrefix
+        label: Workflow Heading (Dark)
+        type: string
+      - name: workflowHeadlineAccent
+        label: Workflow Heading (Teal)
+        type: string
+      - name: workflowSteps
+        label: Workflow Steps
+        type: object
+        list: true
+        fields:
+          - name: number
+            label: Step Number
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: foot
+            label: Footer Tag
+            type: string
+      - name: proofImage
+        label: Critical Work Photo
+        type: image
+        options:
+          media: images
+      - name: proofImageAlt
+        label: Critical Work Photo Alt Text
+        type: string
+      - name: proofTag
+        label: Photo Badge Tag
+        type: string
+      - name: proofKicker
+        label: Proof Kicker
+        type: string
+      - name: proofHeadlinePrefix
+        label: Proof Heading (Dark)
+        type: string
+      - name: proofHeadlineAccent
+        label: Proof Heading (Teal)
+        type: string
+      - name: proofCopy
+        label: Proof Body Copy
+        type: text
+      - name: proofBullets
+        label: Proof Bullet Points
+        type: string
+        list: true
+      - name: ctaText
+        label: Bottom CTA Text
+        type: string
+      - name: ctaButtonLabel
+        label: Bottom CTA Button Label
+        type: string
+
+  - name: about
+    label: About Page
+    type: file
+    path: assets/data/about.json
+    fields:
+      - name: heroImage
+        label: Hero Background Banner
+        type: image
+        options:
+          media: images
+      - name: heroEyebrow
+        label: Hero Eyebrow
+        type: string
+      - name: heroHeadlinePrefix
+        label: Headline (White)
+        type: string
+      - name: heroHeadlineAccent
+        label: Headline (Teal)
+        type: string
+      - name: heroSubtitle
+        label: Hero Subtitle
+        type: string
+      - name: storyKicker
+        label: Story Kicker
+        type: string
+      - name: storyHeadlinePrefix
+        label: Story Heading (Dark)
+        type: string
+      - name: storyHeadlineAccent
+        label: Story Heading (Teal)
+        type: string
+      - name: storyParagraphs
+        label: Story Paragraphs
+        type: text
+        list: true
+      - name: valuesKicker
+        label: Values Kicker
+        type: string
+      - name: valuesHeadlinePrefix
+        label: Values Heading (Dark)
+        type: string
+      - name: valuesHeadlineAccent
+        label: Values Heading (Teal)
+        type: string
+      - name: valuesIntro
+        label: Values Intro
+        type: text
+      - name: valuesCards
+        label: Value Cards
+        type: object
+        list: true
+        fields:
+          - name: number
+            label: Number
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: foot
+            label: Footer Tag
+            type: string
+      - name: missionKicker
+        label: Mission Kicker
+        type: string
+      - name: missionQuote
+        label: Mission Quote
+        type: text
+      - name: missionSubtext
+        label: Mission Supporting Text
+        type: text
+      - name: timelineKicker
+        label: Timeline Kicker
+        type: string
+      - name: timelineHeadlinePrefix
+        label: Timeline Heading (Dark)
+        type: string
+      - name: timelineHeadlineAccent
+        label: Timeline Heading (Teal)
+        type: string
+      - name: timelineSpan
+        label: Timeline Date Span
+        type: string
+      - name: timelineMilestones
+        label: Timeline Milestones
+        type: object
+        list: true
+        fields:
+          - name: year
+            label: Year
+            type: string
+          - name: indexLabel
+            label: Index Label
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: tags
+            label: Tags
+            type: string
+            list: true
+          - name: isCurrent
+            label: Highlight Current Phase
+            type: boolean
+      - name: ctaText
+        label: Bottom CTA Text
+        type: string
+      - name: ctaButtonLabel
+        label: Bottom CTA Button Label
+        type: string
+
+  - name: services
+    label: Services & Carousels
+    type: file
+    path: assets/data/services.json
+    fields:
+      - name: heroEyebrow
+        label: Hero Eyebrow
+        type: string
+      - name: heroHeadlinePrefix
+        label: Headline (White)
+        type: string
+      - name: heroHeadlineAccent
+        label: Headline (Teal)
+        type: string
+      - name: heroSubtitle
+        label: Hero Subtitle
+        type: string
+      - name: heroVisualBarLeft
+        label: Visual Frame Left Label
+        type: string
+      - name: heroVisualBarRight
+        label: Visual Frame Right Label
+        type: string
+      - name: heroVisualImage
+        label: Hero Workflow Diagram / Image
+        type: image
+        options:
+          media: images
+      - name: sections
+        label: Service Sections & Carousels
+        type: object
+        list: true
+        fields:
+          - name: anchorId
+            label: Section Anchor ID
+            type: string
+          - name: number
+            label: Section Number
+            type: string
+          - name: title
+            label: Service Title (Teal Kicker)
+            type: string
+          - name: headlinePrefix
+            label: Editorial Heading (Dark)
+            type: string
+          - name: headlineAccent
+            label: Editorial Heading (Teal)
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: bullets
+            label: Capability Bullets
+            type: string
+            list: true
+          - name: barLeft
+            label: Carousel Top-Left Label
+            type: string
+          - name: barRight
+            label: Carousel Top-Right Spec
+            type: string
+          - name: slides
+            label: Carousel Slides (Add, replace, or reorder)
+            type: object
+            list: true
+            fields:
+              - name: image
+                label: Slide Image
+                type: image
+                options:
+                  media: images
+              - name: alt
+                label: Alt Text
+                type: string
+              - name: caption
+                label: Caption
+                type: string
+      - name: resultsKicker
+        label: Results Strip Kicker
+        type: string
+      - name: resultsStats
+        label: Results Metrics
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: Big Value
+            type: string
+          - name: label
+            label: Description
+            type: string
+      - name: ctaText
+        label: Bottom CTA Text
+        type: string
+      - name: ctaButtonLabel
+        label: Bottom CTA Button Label
+        type: string
+
+  - name: infrastructure
+    label: Infrastructure & Machines
+    type: file
+    path: assets/data/infrastructure.json
+    fields:
+      - name: heroImage
+        label: Hero Background Banner
+        type: image
+        options:
+          media: images
+      - name: heroEyebrow
+        label: Hero Eyebrow
+        type: string
+      - name: heroHeadlinePrefix
+        label: Headline (White)
+        type: string
+      - name: heroHeadlineAccent
+        label: Headline (Teal)
+        type: string
+      - name: heroSubtitle
+        label: Hero Subtitle
+        type: string
+      - name: introKicker
+        label: Intro Kicker
+        type: string
+      - name: introMeta
+        label: Intro Meta Tag
+        type: string
+      - name: introHeadlinePrefix
+        label: Intro Heading (Dark)
+        type: string
+      - name: introHeadlineAccent
+        label: Intro Heading (Teal)
+        type: string
+      - name: introCopy
+        label: Intro Description
+        type: text
+      - name: metrics
+        label: Highlight Metric Cards
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Top Label
+            type: string
+          - name: value
+            label: Big Value
+            type: string
+          - name: subtext
+            label: Bottom Note
+            type: string
+      - name: tableBarLeft
+        label: Table Bar Left
+        type: string
+      - name: tableBarRight
+        label: Table Bar Right
+        type: string
+      - name: equipmentRows
+        label: Equipment Schedule Rows
+        type: object
+        list: true
+        fields:
+          - name: machine
+            label: Machine
+            type: string
+          - name: make
+            label: Make
+            type: string
+          - name: travel
+            label: Travel Limits (mm)
+            type: string
+          - name: tableSize
+            label: Table Size (mm)
+            type: string
+          - name: spindle
+            label: Spindle
+            type: string
+          - name: qty
+            label: Quantity
+            type: string
+          - name: application
+            label: Primary Application
+            type: string
+      - name: supportEquipment
+        label: Support & Auxiliary Equipment Pills
+        type: string
+        list: true
+      - name: controlKicker
+        label: Control Systems Kicker
+        type: string
+      - name: controlHeadlinePrefix
+        label: Control Heading (Dark)
+        type: string
+      - name: controlHeadlineAccent
+        label: Control Heading (Teal)
+        type: string
+      - name: controlCopy
+        label: Control Copy
+        type: text
+      - name: controlPills
+        label: Control Pills
+        type: string
+        list: true
+      - name: machineBarLeft
+        label: Machine Frame Top Left
+        type: string
+      - name: machineBarRight
+        label: Machine Frame Top Right
+        type: string
+      - name: machineImage
+        label: Featured Machine Photo
+        type: image
+        options:
+          media: images
+      - name: machineImageAlt
+        label: Machine Photo Alt Text
+        type: string
+      - name: machineCaptionLeft
+        label: Machine Caption Left
+        type: string
+      - name: machineCaptionRight
+        label: Machine Caption Right
+        type: string
+      - name: galleryCards
+        label: Shop-Floor Gallery Cards
+        type: object
+        list: true
+        fields:
+          - name: barLeft
+            label: Top Bar Left
+            type: string
+          - name: barRight
+            label: Top Bar Right
+            type: string
+          - name: image
+            label: Gallery Photo
+            type: image
+            options:
+              media: images
+          - name: alt
+            label: Alt Text
+            type: string
+          - name: caption
+            label: Caption
+            type: string
+      - name: surfaceKicker
+        label: Surface Intelligence Kicker
+        type: string
+      - name: surfaceMeta
+        label: Surface Sub-label
+        type: string
+      - name: surfaceHeadlinePrefix
+        label: Surface Heading (White)
+        type: string
+      - name: surfaceHeadlineAccent
+        label: Surface Heading (Teal)
+        type: string
+      - name: surfaceCards
+        label: Surface Intelligence Cards
+        type: object
+        list: true
+        fields:
+          - name: number
+            label: Number
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: foot
+            label: Footer Tag
+            type: string
+      - name: ctaText
+        label: Bottom CTA Text
+        type: string
+      - name: ctaButtonLabel
+        label: Bottom CTA Button Label
+        type: string
+
+  - name: materials
+    label: Materials Guide
+    type: file
+    path: assets/data/materials.json
+    fields:
+      - name: heroImage
+        label: Hero Background Banner
+        type: image
+        options:
+          media: images
+      - name: heroEyebrow
+        label: Hero Eyebrow
+        type: string
+      - name: heroHeadlinePrefix
+        label: Headline (White)
+        type: string
+      - name: heroHeadlineAccent
+        label: Headline (Teal)
+        type: string
+      - name: heroSubtitle
+        label: Hero Subtitle
+        type: string
+      - name: introKicker
+        label: Intro Kicker
+        type: string
+      - name: introHeadlinePrefix
+        label: Intro Heading (Dark)
+        type: string
+      - name: introHeadlineAccent
+        label: Intro Heading (Teal)
+        type: string
+      - name: introCopy
+        label: Intro Description
+        type: text
+      - name: tableBarLeft
+        label: Table Bar Left
+        type: string
+      - name: tableBarRight
+        label: Table Bar Right
+        type: string
+      - name: comparisonRows
+        label: Steel Comparison Rows
+        type: object
+        list: true
+        fields:
+          - name: property
+            label: Property
+            type: string
+          - name: din12311
+            label: DIN 1.2311 (Standard P20)
+            type: string
+          - name: din12312
+            label: DIN 1.2312 (P20 + S)
+            type: string
+          - name: din12738
+            label: DIN 1.2738 (P20 + Ni)
+            type: string
+      - name: cardsKicker
+        label: Material Cards Kicker
+        type: string
+      - name: materialCards
+        label: Material Context Cards
+        type: object
+        list: true
+        fields:
+          - name: grade
+            label: Grade Pill
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: tag
+            label: Bottom Tag
+            type: string
+      - name: calloutKicker
+        label: Callout Kicker
+        type: string
+      - name: calloutHeadlinePrefix
+        label: Callout Heading (White)
+        type: string
+      - name: calloutHeadlineAccent
+        label: Callout Heading (Teal)
+        type: string
+      - name: calloutCopy
+        label: Callout Description
+        type: text
+      - name: calloutButtonLabel
+        label: Callout Button Label
+        type: string
+
+  - name: portfolio
+    label: Portfolio & Gallery
+    type: file
+    path: assets/data/portfolio.json
+    fields:
+      - name: heroImage
+        label: Hero Background Banner
+        type: image
+        options:
+          media: images
+      - name: heroEyebrow
+        label: Hero Eyebrow
+        type: string
+      - name: heroHeadlinePrefix
+        label: Headline (White)
+        type: string
+      - name: heroHeadlineAccent
+        label: Headline (Teal)
+        type: string
+      - name: heroSubtitle
+        label: Hero Subtitle
+        type: text
+      - name: sectorKicker
+        label: Browse by Sector Kicker
+        type: string
+      - name: introKicker
+        label: Catalogue Kicker
+        type: string
+      - name: introHeadlinePrefix
+        label: Catalogue Heading (Dark)
+        type: string
+      - name: introHeadlineAccent
+        label: Catalogue Heading (Teal)
+        type: string
+      - name: introCopy
+        label: Catalogue Description
+        type: text
+      - name: categories
+        label: Portfolio Sectors (Categories)
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Sector Slug (e.g. white-goods, automotive)
+            type: string
+            required: true
+          - name: title
+            label: Sector Title
+            type: string
+            required: true
+          - name: image
+            label: Sector Card Image
+            type: image
+            options:
+              media: images
+          - name: description
+            label: Short Description
+            type: text
+      - name: projects
+        label: Portfolio Projects & Photos
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Project Title
+            type: string
+            required: true
+          - name: category
+            label: Sector Slug (matches id above, e.g. white-goods)
+            type: string
+            required: true
+          - name: badgeLabel
+            label: Card Tag Label
+            type: string
+          - name: description
+            label: Project Notes (shown on hover)
+            type: text
+          - name: image
+            label: Project Photo
+            type: image
+            options:
+              media: images
+          - name: alt
+            label: Image Alt Text
+            type: string
+          - name: showInCatalogue
+            label: Show in Main Portfolio Grid
+            type: boolean
+            default: true
+      - name: ctaText
+        label: Bottom CTA Text
+        type: string
+      - name: ctaButtonLabel
+        label: Bottom CTA Button Label
+        type: string
+
+  - name: contact
+    label: Contact Page
+    type: file
+    path: assets/data/contact.json
+    fields:
+      - name: heroEyebrow
+        label: Hero Eyebrow
+        type: string
+      - name: heroHeadlinePrefix
+        label: Headline (White)
+        type: string
+      - name: heroHeadlineAccent
+        label: Headline (Teal)
+        type: string
+      - name: heroSubtitle
+        label: Hero Subtitle
+        type: text
+      - name: asideKicker
+        label: Contact Details Kicker
+        type: string
+      - name: asideHeadlinePrefix
+        label: Aside Heading (Dark)
+        type: string
+      - name: asideHeadlineAccent
+        label: Aside Heading (Teal)
+        type: string
+      - name: asideNote
+        label: Helper Note
+        type: text
+      - name: formKicker
+        label: Form Title
+        type: string
+      - name: serviceOptions
+        label: Service Dropdown Options
+        type: string
+        list: true
+      - name: formSubmitLabel
+        label: Submit Button Label
+        type: string
+      - name: formStatusNote
+        label: Form Footer Note
+        type: text

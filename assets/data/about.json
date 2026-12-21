@@ -1,0 +1,85 @@
+{
+  "heroImage": "assets/images/content/about-hero.jpg",
+  "heroEyebrow": "About PRO CADCAM Services",
+  "heroHeadlinePrefix": "Experience where",
+  "heroHeadlineAccent": "it matters most.",
+  "heroSubtitle": "Engineering insight built from the manufacturing shop floor upward.",
+  "storyKicker": "Our story / Since 2006",
+  "storyHeadlinePrefix": "Design thinking.",
+  "storyHeadlineAccent": "Toolroom discipline.",
+  "storyParagraphs": [
+    "PS Toolings began in October 2006 as Pro CADCAM Services, providing 3D design, product design, reverse engineering, CAM programming up to five axes, 2D drafting, CNC machining and software training.",
+    "Today, PS Toolings is a precision mold maker and supplier of injection-molded, CNC-machined components. We take on complex tooling challenges—new builds, modification work, production recovery and the engineering decisions that make the difference between an attractive model and a reliable product.",
+    "Our work is led by Prakash Shetty, a mechanical engineer whose career began in the Godrej & Boyce toolroom and aerospace component manufacturing. That practical foundation is what keeps every PS Toolings solution grounded in manufacturability."
+  ],
+  "valuesKicker": "What guides us",
+  "valuesHeadlinePrefix": "Principles forged on",
+  "valuesHeadlineAccent": "the shop floor.",
+  "valuesIntro": "Three operating commitments behind every mold, fixture, and production part.",
+  "valuesCards": [
+    {
+      "number": "01",
+      "title": "Own the outcome",
+      "description": "We think across the full workflow—from intent and materials to tooling, process and final part.",
+      "foot": "Full-workflow accountability"
+    },
+    {
+      "number": "02",
+      "title": "Build for reality",
+      "description": "Every proposal is shaped by manufacturing constraints, performance and repeatability.",
+      "foot": "Precision & repeatability"
+    },
+    {
+      "number": "03",
+      "title": "Keep improving",
+      "description": "We continually upgrade technologies and processes to meet changing needs.",
+      "foot": "Continuous capability growth"
+    }
+  ],
+  "missionKicker": "Our mission",
+  "missionQuote": "“To become the preferred partner for converting ideas and concepts into actual products.”",
+  "missionSubtext": "One point of contact for ideation, conceptualisation, product design, tooling and part manufacturing.",
+  "timelineKicker": "The path",
+  "timelineHeadlinePrefix": "Two decades of",
+  "timelineHeadlineAccent": "toolroom evolution.",
+  "timelineSpan": "2006 — Today · Mumbai",
+  "timelineMilestones": [
+    {
+      "year": "2006",
+      "indexLabel": "01 / Foundation",
+      "title": "Pro CADCAM Services",
+      "description": "Design, CAD/CAM, reverse engineering and CNC expertise established in Mumbai.",
+      "tags": [
+        "CAD/CAM",
+        "Reverse Engineering",
+        "CNC"
+      ],
+      "isCurrent": false
+    },
+    {
+      "year": "2010",
+      "indexLabel": "02 / Expansion",
+      "title": "Precision tooling & molding",
+      "description": "A dedicated precision tooling and injection-molded component practice takes shape.",
+      "tags": [
+        "Mold Making",
+        "Injection Molding"
+      ],
+      "isCurrent": false
+    },
+    {
+      "year": "Today",
+      "indexLabel": "03 / End-to-End",
+      "title": "One partner, end to end",
+      "description": "Products, tools and precision parts delivered for demanding industrial applications.",
+      "tags": [
+        "Design",
+        "Tooling",
+        "Production"
+      ],
+      "isCurrent": true
+    }
+  ],
+  "ctaText": "Need an engineering partner who understands the workshop?",
+  "ctaButtonLabel": "Start a conversation"
+}

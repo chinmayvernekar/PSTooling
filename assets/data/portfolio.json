@@ -1,0 +1,285 @@
+{
+  "heroImage": "assets/images/portfolio/image2.jpeg",
+  "heroEyebrow": "Selected work",
+  "heroHeadlinePrefix": "Designed for the",
+  "heroHeadlineAccent": "real world.",
+  "heroSubtitle": "A selection of product, tooling and component work delivered across industrial, automotive, electrical and consumer applications.",
+  "sectorKicker": "Browse by sector",
+  "introKicker": "Project catalogue",
+  "introHeadlinePrefix": "From the first brief",
+  "introHeadlineAccent": "to the finished part.",
+  "introCopy": "Every project brings practical tooling and manufacturing knowledge to the original product requirement. Hover a photograph to read the project notes from the portfolio review.",
+  "categories": [
+    {
+      "id": "white-goods",
+      "title": "White Goods",
+      "image": "assets/images/showcase/white-goods/toweldispenser.jpg",
+      "description": "Consumer appliances and daily-use product housings."
+    },
+    {
+      "id": "electrical",
+      "title": "Electrical",
+      "image": "assets/images/showcase/electrical/eolr.jpg",
+      "description": "Durable electrical enclosures and component systems."
+    },
+    {
+      "id": "automotive",
+      "title": "Automotive",
+      "image": "assets/images/portfolio/image37.jpeg",
+      "description": "Automotive tooling, trim and production components."
+    },
+    {
+      "id": "general-engineering",
+      "title": "General Engineering",
+      "image": "assets/images/showcase/general-engineering/blower.jpg",
+      "description": "Purpose-built parts for industrial applications."
+    },
+    {
+      "id": "toys",
+      "title": "Toys",
+      "image": "assets/images/showcase/toys/doctor-set-kit.jpg",
+      "description": "Detailed consumer-product and toy tooling."
+    },
+    {
+      "id": "furniture",
+      "title": "Furniture",
+      "image": "assets/images/portfolio/image40.jpeg",
+      "description": "Furniture fittings, forms and molded details."
+    },
+    {
+      "id": "medical",
+      "title": "Medical",
+      "image": "assets/images/portfolio/image9.jpeg",
+      "description": "Sanitary and medical-adjacent product assemblies."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Towel dispenser",
+      "category": "white-goods",
+      "badgeLabel": "Product development",
+      "description": "Product design. All parts molds developed. Molded part supply.",
+      "image": "assets/images/portfolio/image2.jpeg",
+      "alt": "Towel dispenser",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Hand dryer",
+      "category": "white-goods",
+      "badgeLabel": "Injection tooling",
+      "description": "All plastic parts molds for PC and PCGF30. Supply of molded components.",
+      "image": "assets/images/portfolio/image3.jpeg",
+      "alt": "Hand dryer components",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Board game cubes",
+      "category": "toys",
+      "badgeLabel": "Consumer product",
+      "description": "Product design. 4 cavity injection mold. Supply of parts. High quality fit and finish required.",
+      "image": "assets/images/portfolio/image4.jpeg",
+      "alt": "Board game cubes",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Reflector mold for lighting",
+      "category": "electrical",
+      "badgeLabel": "Lighting tooling",
+      "description": "Reflector mold for lighting. Image: mold insert.",
+      "image": "assets/images/portfolio/image5.jpeg",
+      "alt": "Lighting reflector mold insert",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Automatic sanitiser dispenser",
+      "category": "medical",
+      "badgeLabel": "Product to production",
+      "description": "Auto sanitiser dispenser for Germany. Product design, tool development and molded part supply.",
+      "image": "assets/images/portfolio/image6.jpeg",
+      "alt": "Automatic sanitiser dispenser",
+      "showInCatalogue": true
+    },
+    {
+      "title": "ScanFit side arm",
+      "category": "medical",
+      "badgeLabel": "Assembly tooling",
+      "description": "ScanFit side arm. Molding material: ABS.",
+      "image": "assets/images/portfolio/image7.jpeg",
+      "alt": "ScanFit side arm",
+      "showInCatalogue": true
+    },
+    {
+      "title": "ScanFit assemblies",
+      "category": "medical",
+      "badgeLabel": "Assembly tooling",
+      "description": "ScanFit assemblies. All part molds done by PS Toolings.",
+      "image": "assets/images/portfolio/image9.jpeg",
+      "alt": "ScanFit assemblies",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Nylon 66 GF35FR component",
+      "category": "electrical",
+      "badgeLabel": "Electrical",
+      "description": "Electrical component. Nylon 66 GF35FR. Part size 550 x 300 x 310 mm.",
+      "image": "assets/images/portfolio/image11.jpeg",
+      "alt": "Nylon 66 GF35FR electrical component",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Dinosaur set tooling",
+      "category": "toys",
+      "badgeLabel": "Complex surfacing",
+      "description": "Molds for a dinosaur set in PP. Complex surfacing.",
+      "image": "assets/images/portfolio/image13.jpeg",
+      "alt": "Dinosaur set mold",
+      "showInCatalogue": true
+    },
+    {
+      "title": "EV charger parts",
+      "category": "electrical",
+      "badgeLabel": "Electrical mobility",
+      "description": "EV charger parts in ABS + PC + FR.",
+      "image": "assets/images/portfolio/image22.jpeg",
+      "alt": "EV charger part",
+      "showInCatalogue": true
+    },
+    {
+      "title": "LH + RH family tool",
+      "category": "automotive",
+      "badgeLabel": "Family tooling",
+      "description": "LH + RH family tool. Molding material ABS + PC + FR. Mold size 760 x 360 x 420 mm.",
+      "image": "assets/images/portfolio/image28.jpeg",
+      "alt": "LH and RH family tool",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Support wheel",
+      "category": "general-engineering",
+      "badgeLabel": "Engineering component",
+      "description": "Support wheel. Glass filled nylon for high strength. Tool development.",
+      "image": "assets/images/portfolio/image33.jpeg",
+      "alt": "Support wheel",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Gas trolley wheel",
+      "category": "general-engineering",
+      "badgeLabel": "Assembly",
+      "description": "Gas wheel trolley. Assembly with trolley, wheel, wheel cover and handle.",
+      "image": "assets/images/portfolio/image35.jpeg",
+      "alt": "Gas trolley wheel assembly",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Honda Activa silencer cover",
+      "category": "automotive",
+      "badgeLabel": "Automotive",
+      "description": "Silencer cover for Honda Activa. Injection mold developed with etched detailing.",
+      "image": "assets/images/portfolio/image37.jpeg",
+      "alt": "Honda Activa silencer cover",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Air filter tooling",
+      "category": "automotive",
+      "badgeLabel": "Automotive",
+      "description": "Air filter for two wheelers. Paper is insert molded during the molding process.",
+      "image": "assets/images/portfolio/image39.jpeg",
+      "alt": "Two wheeler air filter",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Chair back with IML",
+      "category": "furniture",
+      "badgeLabel": "Furniture",
+      "description": "Chair back mold with IML. Injection mold for a chair back that snap fits into the plastic chair.",
+      "image": "assets/images/portfolio/image40.jpeg",
+      "alt": "Chair back mold with IML",
+      "showInCatalogue": true
+    },
+    {
+      "title": "PC chair back inserts",
+      "category": "furniture",
+      "badgeLabel": "Furniture",
+      "description": "PC transparent back inserts for a plastic chair.",
+      "image": "assets/images/portfolio/image41.jpeg",
+      "alt": "Transparent polycarbonate chair back inserts",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Centre table leg tool",
+      "category": "furniture",
+      "badgeLabel": "Furniture",
+      "description": "Leg mold for a centre table. Four cavity leg mold.",
+      "image": "assets/images/portfolio/image43.jpeg",
+      "alt": "Centre table leg mold",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Applicator",
+      "category": "general-engineering",
+      "badgeLabel": "Product optimisation",
+      "description": "Smart design developed from customer inputs. Multiple parts converted into a single part.",
+      "image": "assets/images/portfolio/image56.jpeg",
+      "alt": "Applicator product",
+      "showInCatalogue": true
+    },
+    {
+      "title": "Ultrasonic mosquito repellent cover",
+      "category": "electrical",
+      "badgeLabel": "Consumer product",
+      "description": "Aesthetic front cover and back cover with insert molding.",
+      "image": "assets/images/portfolio/image59.jpeg",
+      "alt": "Ultrasonic mosquito repellent covers",
+      "showInCatalogue": true
+    },
+    {
+      "title": "White goods back body",
+      "category": "white-goods",
+      "badgeLabel": "White Goods",
+      "description": "Appliance rear housing CAD & mold tooling.",
+      "image": "assets/images/showcase/white-goods/back-body.jpg",
+      "alt": "Back body housing",
+      "showInCatalogue": false
+    },
+    {
+      "title": "Front body cabinet",
+      "category": "white-goods",
+      "badgeLabel": "White Goods",
+      "description": "Thin-wall appliance front cabinet mold development.",
+      "image": "assets/images/showcase/white-goods/front-body-cabinet.jpg",
+      "alt": "Front body cabinet",
+      "showInCatalogue": false
+    },
+    {
+      "title": "EOLR electrical enclosure",
+      "category": "electrical",
+      "badgeLabel": "Electrical",
+      "description": "Electrical relay housing CAD & injection mold.",
+      "image": "assets/images/showcase/electrical/eolr.jpg",
+      "alt": "EOLR enclosure",
+      "showInCatalogue": false
+    },
+    {
+      "title": "Industrial blower housing",
+      "category": "general-engineering",
+      "badgeLabel": "General Engineering",
+      "description": "Industrial blower CAD & mold development.",
+      "image": "assets/images/showcase/general-engineering/blower.jpg",
+      "alt": "Blower housing",
+      "showInCatalogue": false
+    },
+    {
+      "title": "Doctor set kit",
+      "category": "toys",
+      "badgeLabel": "Toys",
+      "description": "Multi-cavity consumer toy tooling.",
+      "image": "assets/images/showcase/toys/doctor-set-kit.jpg",
+      "alt": "Doctor set kit",
+      "showInCatalogue": false
+    }
+  ],
+  "ctaText": "Want your project to be the next one here?",
+  "ctaButtonLabel": "Start a conversation"
+}

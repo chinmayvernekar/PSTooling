@@ -1,0 +1,20 @@
+{
+  "heroEyebrow": "Start a project",
+  "heroHeadlinePrefix": "Let’s make your next idea",
+  "heroHeadlineAccent": "real.",
+  "heroSubtitle": "Tell us what you need. A sketch, part sample, drawing or detailed brief is a good place to start.",
+  "asideKicker": "Contact details",
+  "asideHeadlinePrefix": "Bring us the",
+  "asideHeadlineAccent": "challenge.",
+  "asideNote": "We’ll use your preferred contact method to discuss the brief.",
+  "formKicker": "Project enquiry",
+  "serviceOptions": [
+    "Product design & development",
+    "Plastic injection mold making",
+    "Rapid / pilot tooling",
+    "Precision components / machine spares",
+    "Other engineering enquiry"
+  ],
+  "formSubmitLabel": "Prepare enquiry email",
+  "formStatusNote": "Submitting opens your email application with the completed enquiry—no project data is stored on this site."
+}
