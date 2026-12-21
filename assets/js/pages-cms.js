@@ -13,6 +13,8 @@
       .replace(/"/g, '&quot;')
       .replace(/'/g, '&#39;');
 
+  const escLines = (str) => esc(str).replace(/\r?\n/g, '<br>');
+
   function resolveImgPath(src) {
     if (!src || typeof src !== 'string') return null;
     const trimmed = src.trim();
@@ -52,8 +54,8 @@
     if (!prefix && !accent) return;
     const el = typeof selector === 'string' ? root.querySelector(selector) : selector;
     if (!el) return;
-    const p = prefix ? esc(prefix) + ' ' : '';
-    const a = accent ? `<em>${esc(accent)}</em>` : '';
+    const p = prefix ? escLines(prefix) + (/\n\s*$/.test(prefix) ? '' : ' ') : '';
+    const a = accent ? `<em>${escLines(accent)}</em>` : '';
     el.innerHTML = `${p}${a}`;
   }
 
@@ -134,7 +136,7 @@
     if (p.heroBadgeNumber || p.heroBadgeText) {
       const badge = document.querySelector('.visual-badge');
       if (badge) {
-        badge.innerHTML = `<span>${esc(p.heroBadgeNumber || '01')}</span><b>${esc(p.heroBadgeText || '')}</b>`;
+        badge.innerHTML = `<span>${esc(p.heroBadgeNumber || '01')}</span><b>${escLines(p.heroBadgeText || '')}</b>`;
       }
     }
     if (Array.isArray(p.heroMetrics) && p.heroMetrics.length) {
@@ -149,7 +151,7 @@
     setText('.capability-kicker-col .section-kicker', p.capKicker);
     setText('.capability-meta', p.capMeta);
     setSplitHeadline('.capability-intro .split-heading h2', p.capHeadlinePrefix, p.capHeadlineAccent);
-    setText('.capability-intro .split-heading > div > p', p.capIntro);
+    setText('.capability-intro .split-heading > div:last-child > p', p.capIntro);
     if (Array.isArray(p.capabilityCards) && p.capabilityCards.length) {
       const cards = document.querySelectorAll('.capability-intro .service-card');
       p.capabilityCards.forEach((c, idx) => {
@@ -157,7 +159,8 @@
         if (!card) return;
         if (c.link) card.setAttribute('href', c.link);
         setText('.number', c.number, card);
-        setText('h3', c.title, card);
+        const h3 = card.querySelector('h3');
+        if (h3 && c.title) h3.innerHTML = escLines(c.title);
         setText('p', c.description, card);
       });
     }
@@ -284,12 +287,17 @@
               })
               .join('');
 
+            const pre = sec.headlinePrefix
+              ? escLines(sec.headlinePrefix) + (/\n\s*$/.test(sec.headlinePrefix) ? '' : ' ')
+              : '';
+            const acc = sec.headlineAccent ? `<em>${escLines(sec.headlineAccent)}</em>` : '';
+
             return `
             <article id="${esc(sec.anchorId || `service-${idx + 1}`)}" class="service-detail service-detail--lead">
               <div class="detail-number">${esc(sec.number || String(idx + 1).padStart(2, '0'))}</div>
               <div>
                 <p class="section-kicker${idx === 0 ? ' section-kicker--lead' : ''}">${esc(sec.title)}</p>
-                <h2>${esc(sec.headlinePrefix || '')} <em>${esc(sec.headlineAccent || '')}</em></h2>
+                <h2>${pre}${acc}</h2>
               </div>
               <div>
                 <p>${esc(sec.description || '')}</p>
@@ -338,7 +346,7 @@
     setText('.infra-kicker-col .section-kicker', p.introKicker);
     setText('.infra-meta', p.introMeta);
     setSplitHeadline('.equipment-intro h2', p.introHeadlinePrefix, p.introHeadlineAccent);
-    setText('.equipment-intro .split-heading > div > p', p.introCopy);
+    setText('.equipment-intro .split-heading > div:last-child > p', p.introCopy);
 
     if (Array.isArray(p.metrics) && p.metrics.length) {
       const wrap = document.querySelector('.infra-metrics');
@@ -514,15 +522,7 @@
         gridWrap.innerHTML = visible
           .map((pr) => {
             const url = resolveImgPath(pr.image) || '';
-            return `
-            <article class="portfolio-item" tabindex="0">
-              <img src="${esc(url)}" alt="${esc(pr.alt || pr.title)}">
-              <div>
-                <span>${esc(pr.badgeLabel || catMap[pr.category] || 'Portfolio')}</span>
-                <h2>${esc(pr.title)}</h2>
-                <p>${esc(pr.description || '')}</p>
-              </div>
-            </article>`;
+            return `<article class="portfolio-item" tabindex="0"><img src="${esc(url)}" alt="${esc(pr.alt || pr.title)}"><div><span>${esc(pr.badgeLabel || catMap[pr.category] || 'Portfolio')}</span><h2>${esc(pr.title)}</h2><p>${esc(pr.description || '')}</p></div></article>`;
           })
           .join('');
       }
@@ -534,21 +534,20 @@
     if (!view || !p || !Array.isArray(p.categories) || !p.categories.length) return;
     const requested = new URLSearchParams(location.search).get('category');
     const activeCat = p.categories.find((c) => c.id === requested) || p.categories[0];
-    const items = (p.projects || []).filter((pr) => pr.category === activeCat.id);
+    const items =
+      Array.isArray(activeCat.gallery) && activeCat.gallery.length
+        ? activeCat.gallery
+        : (p.projects || []).filter((pr) => pr.category === activeCat.id);
 
     document.title = `${activeCat.title} Portfolio | Pro CADCAM Services`;
-    view.innerHTML = `
-      <p class="eyebrow">Portfolio</p>
-      <h1>${esc(activeCat.title)}</h1>
-      <p class="lede">${esc(activeCat.description || 'Selected examples of tooling and product work from this sector.')}</p>
-      <div class="category-project-grid">
-        ${items
-          .map((pr, idx) => {
-            const url = resolveImgPath(pr.image) || '';
-            return `<figure><img src="${esc(url)}" alt="${esc(pr.alt || `${activeCat.title} project ${idx + 1}`)}"><figcaption>${esc(pr.title || `${activeCat.title} project`)}</figcaption></figure>`;
-          })
-          .join('')}
-      </div>`;
+    view.innerHTML = `<p class="eyebrow">Portfolio</p><h1>${esc(activeCat.title)}</h1><p class="lede">Selected examples of tooling and product work from this sector.</p><div class="category-project-grid">${items
+      .map((item, idx) => {
+        const url = resolveImgPath(item.image) || '';
+        const alt = item.alt || `${activeCat.title} project ${idx + 1}`;
+        const caption = item.caption || item.title || `${activeCat.title} project`;
+        return `<figure><img src="${esc(url)}" alt="${esc(alt)}"><figcaption>${esc(caption)}</figcaption></figure>`;
+      })
+      .join('')}</div>`;
   }
 
   function hydrateContact(p, settings) {
@@ -574,14 +573,15 @@
 
     if (settings) {
       const lines = document.querySelector('.contact-lines');
-      if (lines && (settings.email || (settings.phones && settings.phones.length) || settings.address)) {
+      const addrText = p?.locationAddress || settings.address;
+      if (lines && (settings.email || (settings.phones && settings.phones.length) || addrText)) {
         const emailHtml = settings.email
           ? `<a href="mailto:${esc(settings.email)}"><span>Email</span>${esc(settings.email)}</a>`
           : '';
         const phoneHtml = (settings.phones || [])
           .map((ph) => `<a href="tel:${esc(ph.replace(/[^+\d]/g, ''))}"><span>Phone</span>${esc(ph)}</a>`)
           .join('');
-        const addrHtml = settings.address ? `<p><span>Location</span>${esc(settings.address)}</p>` : '';
+        const addrHtml = addrText ? `<p><span>Location</span>${escLines(addrText)}</p>` : '';
         lines.innerHTML = `${emailHtml}${phoneHtml}${addrHtml}`;
       }
     }

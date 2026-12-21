@@ -1,17 +1,17 @@
 {
   "heroEyebrow": "Engineering capabilities",
-  "heroHeadlinePrefix": "From a blank screen to a",
+  "heroHeadlinePrefix": "From a blank screen\nto a",
   "heroHeadlineAccent": "finished part.",
   "heroSubtitle": "A connected service stack for teams that need to move with certainty.",
   "heroVisualBarLeft": "01 / WORKFLOW",
   "heroVisualBarRight": "EMPATHISE → TEST",
-  "heroVisualImage": "assets/images/content/services-workflow.gif",
+  "heroVisualImage": "https://static.wixstatic.com/media/8246d9_c7812a81c6b84a7883734f2593a048b3~mv2.gif/v1/fill/w_1600,h_850,al_c,q_85,enc_avif,quality_auto/8246d9_c7812a81c6b84a7883734f2593a048b3~mv2.gif",
   "sections": [
     {
       "anchorId": "design",
       "number": "01",
       "title": "Product design & development",
-      "headlinePrefix": "Imagine. Think.",
+      "headlinePrefix": "Imagine. Think.\n",
       "headlineAccent": "Create.",
       "description": "We turn a concept or idea into an efficient, manufacturable product. The work begins with the end user and moves through design definition, ideation, prototype development and testing.",
       "bullets": [
@@ -48,7 +48,7 @@
       "anchorId": "molds",
       "number": "02",
       "title": "Plastic injection mold making",
-      "headlinePrefix": "Art meets",
+      "headlinePrefix": "Art meets\n",
       "headlineAccent": "repeatability.",
       "description": "Precision molds engineered for the actual production environment. We support new builds, modification work, troubleshooting and recovery of tooling issues.",
       "bullets": [
@@ -85,7 +85,7 @@
       "anchorId": "molding",
       "number": "03",
       "title": "Part production",
-      "headlinePrefix": "Plastic injection",
+      "headlinePrefix": "Plastic injection\n",
       "headlineAccent": "molding.",
       "description": "Production-ready molded parts for validated designs, from short pilot runs through repeat production. Our molding capability stays closely connected to the tooling team for faster problem solving.",
       "bullets": [
@@ -122,7 +122,7 @@
       "anchorId": "rapid",
       "number": "04",
       "title": "Rapid / soft / pilot tooling",
-      "headlinePrefix": "Test fast.",
+      "headlinePrefix": "Test fast.\n",
       "headlineAccent": "Launch smarter.",
       "description": "When time-to-market is critical, rapid tools help prove functionality, manufacturability, reliability and color selection before a large tooling commitment.",
       "bullets": [
@@ -159,7 +159,7 @@
       "anchorId": "components",
       "number": "05",
       "title": "Precision / molded components",
-      "headlinePrefix": "Built to keep",
+      "headlinePrefix": "Built to keep\n",
       "headlineAccent": "operations moving.",
       "description": "We manufacture CNC-milled, CNC-turned and injection-molded components for defence, aerospace, engineering and machine applications. Existing samples and drawings become reliable local parts.",
       "bullets": [

@@ -1,11 +1,12 @@
 {
   "heroEyebrow": "Start a project",
-  "heroHeadlinePrefix": "Let’s make your next idea",
+  "heroHeadlinePrefix": "Let’s make your\nnext idea",
   "heroHeadlineAccent": "real.",
   "heroSubtitle": "Tell us what you need. A sketch, part sample, drawing or detailed brief is a good place to start.",
   "asideKicker": "Contact details",
-  "asideHeadlinePrefix": "Bring us the",
+  "asideHeadlinePrefix": "Bring us\nthe",
   "asideHeadlineAccent": "challenge.",
+  "locationAddress": "32, Gilbert Compound, Durga Mandir Road, Kherani,\nSakinaka,\nAndheri East, Mumbai 400072",
   "asideNote": "We’ll use your preferred contact method to discuss the brief.",
   "formKicker": "Project enquiry",
   "serviceOptions": [

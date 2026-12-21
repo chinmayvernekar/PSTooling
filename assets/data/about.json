@@ -1,11 +1,11 @@
 {
-  "heroImage": "assets/images/content/about-hero.jpg",
+  "heroImage": "https://static.wixstatic.com/media/8246d9_24218ff956c0409491ba9ac719803b25~mv2.jpg/v1/fill/w_1800,h_850,al_c,q_85,enc_avif,quality_auto/8246d9_24218ff956c0409491ba9ac719803b25~mv2.jpg",
   "heroEyebrow": "About PRO CADCAM Services",
-  "heroHeadlinePrefix": "Experience where",
+  "heroHeadlinePrefix": "Experience where\n",
   "heroHeadlineAccent": "it matters most.",
   "heroSubtitle": "Engineering insight built from the manufacturing shop floor upward.",
   "storyKicker": "Our story / Since 2006",
-  "storyHeadlinePrefix": "Design thinking.",
+  "storyHeadlinePrefix": "Design thinking.\n",
   "storyHeadlineAccent": "Toolroom discipline.",
   "storyParagraphs": [
     "PS Toolings began in October 2006 as Pro CADCAM Services, providing 3D design, product design, reverse engineering, CAM programming up to five axes, 2D drafting, CNC machining and software training.",
@@ -13,7 +13,7 @@
     "Our work is led by Prakash Shetty, a mechanical engineer whose career began in the Godrej & Boyce toolroom and aerospace component manufacturing. That practical foundation is what keeps every PS Toolings solution grounded in manufacturability."
   ],
   "valuesKicker": "What guides us",
-  "valuesHeadlinePrefix": "Principles forged on",
+  "valuesHeadlinePrefix": "Principles forged on\n",
   "valuesHeadlineAccent": "the shop floor.",
   "valuesIntro": "Three operating commitments behind every mold, fixture, and production part.",
   "valuesCards": [
@@ -40,7 +40,7 @@
   "missionQuote": "“To become the preferred partner for converting ideas and concepts into actual products.”",
   "missionSubtext": "One point of contact for ideation, conceptualisation, product design, tooling and part manufacturing.",
   "timelineKicker": "The path",
-  "timelineHeadlinePrefix": "Two decades of",
+  "timelineHeadlinePrefix": "Two decades of\n",
   "timelineHeadlineAccent": "toolroom evolution.",
   "timelineSpan": "2006 — Today · Mumbai",
   "timelineMilestones": [

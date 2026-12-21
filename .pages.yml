@@ -743,17 +743,29 @@ content:
           - name: description
             label: Short Description
             type: text
+          - name: gallery
+            label: Sector Gallery Images
+            type: object
+            list: true
+            fields:
+              - name: image
+                label: Photo
+                type: image
+                options:
+                  media: images
+              - name: alt
+                label: Alt Text
+                type: string
+              - name: caption
+                label: Caption
+                type: string
       - name: projects
-        label: Portfolio Projects & Photos
+        label: Portfolio Catalogue Projects (Main Grid)
         type: object
         list: true
         fields:
           - name: title
             label: Project Title
-            type: string
-            required: true
-          - name: category
-            label: Sector Slug (matches id above, e.g. white-goods)
             type: string
             required: true
           - name: badgeLabel
@@ -770,10 +782,6 @@ content:
           - name: alt
             label: Image Alt Text
             type: string
-          - name: showInCatalogue
-            label: Show in Main Portfolio Grid
-            type: boolean
-            default: true
       - name: ctaText
         label: Bottom CTA Text
         type: string
@@ -807,6 +815,9 @@ content:
       - name: asideHeadlineAccent
         label: Aside Heading (Teal)
         type: string
+      - name: locationAddress
+        label: Workshop Address (Contact Page)
+        type: text
       - name: asideNote
         label: Helper Note
         type: text

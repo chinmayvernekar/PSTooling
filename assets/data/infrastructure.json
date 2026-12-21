@@ -1,12 +1,12 @@
 {
-  "heroImage": "assets/images/content/infra-hero.jpg",
+  "heroImage": "https://static.wixstatic.com/media/8246d9_d55d79b837fa4dcbbc5de5de3e5ee301~mv2.jpg/v1/fill/w_1800,h_850,al_c,q_85,enc_avif,quality_auto/1___VMX24i-XP-Angle_edited.jpg",
   "heroEyebrow": "Shop-floor capability",
-  "heroHeadlinePrefix": "Capacity with",
+  "heroHeadlinePrefix": "Capacity with\n",
   "heroHeadlineAccent": "control.",
   "heroSubtitle": "Machines selected for precision, paired with a workflow built for dependable delivery.",
   "introKicker": "01 / Equipment",
   "introMeta": "In-House Toolroom · Mumbai",
-  "introHeadlinePrefix": "Capability that starts",
+  "introHeadlinePrefix": "Capability that starts\n",
   "introHeadlineAccent": "on the shop floor.",
   "introCopy": "Our CNC, EDM and support equipment gives the team the flexibility to tackle precise cavity work, complex components and larger stock removal in-house.",
   "metrics": [
@@ -106,7 +106,7 @@
     "140T × 2 and 180T injection molding machines"
   ],
   "controlKicker": "02 / Control systems",
-  "controlHeadlinePrefix": "Toolpaths are only as good as their",
+  "controlHeadlinePrefix": "Toolpaths are only\nas good as their\n",
   "controlHeadlineAccent": "execution.",
   "controlCopy": "The Hurco WinMax control platform supports both conversational programming and complex CAM-generated G-code. Native solid-model import helps the operator work directly with part geometry at the machine.",
   "controlPills": [
@@ -137,7 +137,7 @@
   ],
   "surfaceKicker": "03 / Surface intelligence",
   "surfaceMeta": "WinMax® Motion Control",
-  "surfaceHeadlinePrefix": "Precision is not",
+  "surfaceHeadlinePrefix": "Precision is not\n",
   "surfaceHeadlineAccent": "just a measurement.",
   "surfaceCards": [
     {

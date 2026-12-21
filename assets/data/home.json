@@ -1,12 +1,12 @@
 {
   "heroEyebrow": "Precision engineering · Mumbai, India",
-  "heroHeadlinePrefix": "Ideas engineered into",
+  "heroHeadlinePrefix": "Ideas engineered\ninto",
   "heroHeadlineAccent": "reality.",
   "heroCopy": "From the first CAD concept to precision tooling and production-ready parts, PS Toolings brings the entire manufacturing journey under one roof.",
-  "heroImage": "assets/images/content/home-hero.jpg",
+  "heroImage": "https://static.wixstatic.com/media/8246d9_6c8a10e91a4a42e3a15fe016a1922523~mv2.jpg/v1/fit/w_1280,h_960,q_85,enc_avif,quality_auto/8246d9_6c8a10e91a4a42e3a15fe016a1922523~mv2.jpg",
   "heroVisualLabel": "CNC / TOOLING / COMPONENTS",
   "heroBadgeNumber": "01",
-  "heroBadgeText": "Design to production",
+  "heroBadgeText": "Design\nto production",
   "heroMetrics": [
     {
       "value": "2006",
@@ -23,43 +23,43 @@
   ],
   "capKicker": "01 / Capability stack",
   "capMeta": "Design · Tooling · Production",
-  "capHeadlinePrefix": "One engineering partner.",
+  "capHeadlinePrefix": "One engineering partner.\n",
   "capHeadlineAccent": "Every critical step.",
   "capIntro": "We eliminate handoffs between design, toolroom and manufacturing—so your ideas reach the market with fewer compromises and more control.",
   "capabilityCards": [
     {
       "number": "01",
-      "title": "Product design & development",
+      "title": "Product design\n& development",
       "description": "Research-led concept development, CAD, prototypes and DFM thinking.",
       "link": "services.html#design"
     },
     {
       "number": "02",
-      "title": "Injection mold making",
+      "title": "Injection mold\nmaking",
       "description": "Precision mold engineering, new builds, modifications and recovery.",
       "link": "services.html#molds"
     },
     {
       "number": "03",
-      "title": "Rapid pilot tooling",
+      "title": "Rapid pilot\ntooling",
       "description": "Fast, practical tooling for testing, early production and market entry.",
       "link": "services.html#rapid"
     },
     {
       "number": "04",
-      "title": "Precision components",
+      "title": "Precision\ncomponents",
       "description": "CNC milled, turned and molded parts in demanding materials.",
       "link": "services.html#components"
     }
   ],
   "statementKicker": "Imagine / Think / Create",
-  "statementHeadlinePrefix": "Not a machine shop.",
-  "statementHeadlineAccent": "A problem-solving toolroom.",
+  "statementHeadlinePrefix": "Not a machine shop.\n",
+  "statementHeadlineAccent": "A problem-solving\ntoolroom.",
   "statementCopy": "PS Toolings works at the intersection of design intent and manufacturing reality. Our shop-floor knowledge means complex ideas are engineered for the way they will actually be made.",
   "statementButtonLabel": "Meet PS Toolings",
   "workflowKicker": "02 / Our method",
   "workflowMeta": "5-Stage Engineering Loop",
-  "workflowHeadlinePrefix": "Built around the",
+  "workflowHeadlinePrefix": "Built around the\n",
   "workflowHeadlineAccent": "real-world use case.",
   "workflowSteps": [
     {
@@ -93,11 +93,11 @@
       "foot": "Validation"
     }
   ],
-  "proofImage": "assets/images/content/home-proof.jpg",
+  "proofImage": "https://static.wixstatic.com/media/8246d9_a4df90b684cc4119847a4253dcae8d1a~mv2.jpg/v1/fill/w_800,h_800,al_c,q_85,enc_avif,quality_auto/8246d9_a4df90b684cc4119847a4253dcae8d1a~mv2.jpg",
   "proofImageAlt": "Precision-machined component",
   "proofTag": "PS / 2026",
   "proofKicker": "03 / Built for critical work",
-  "proofHeadlinePrefix": "When replacement is not an",
+  "proofHeadlinePrefix": "When replacement\nis not an",
   "proofHeadlineAccent": "option.",
   "proofCopy": "We machine precision components and develop indigenous spares for engineering, FMCG, defence and aerospace applications—shortening downtime and replacing long import cycles.",
   "proofBullets": [
