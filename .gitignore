@@ -1,0 +1,12 @@
+# Dependencies & build artifacts for Sanity Studio
+studio/node_modules/
+studio/.sanity/
+studio/dist/
+studio/.env
+studio/.env.*
+!studio/.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
