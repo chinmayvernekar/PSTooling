@@ -35,12 +35,22 @@
         {
           "image": "assets/images/portfolio/image6.jpeg",
           "alt": "Sanitiser dispenser",
-          "caption": "Product development till Manufacturing"
+          "caption": "Product development and Manufacturing"
         },
         {
           "image": "assets/images/portfolio/image4.jpeg",
           "alt": "Board Games Cube",
-          "caption": "Fit and Finish"
+          "caption": "Fit and Finish, Product and part Manufacturing"
+        },
+        {
+          "image": "assets/images/showcase/consumer/soap-case.jpg",
+          "alt": "Soap case",
+          "caption": "Soap Case product and Tool development"
+        },
+        {
+          "image": "assets/images/portfolio/image2.jpeg",
+          "alt": "Tissue Dispenser",
+          "caption": "Product development and part manufacturing"
         }
       ]
     },
