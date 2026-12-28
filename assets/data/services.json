@@ -60,7 +60,7 @@
       "title": "Plastic injection mold making",
       "headlinePrefix": "Art meets\n",
       "headlineAccent": "repeatability.",
-      "description": "Precision molds engineered for the actual production environment. We support new builds, modification work, troubleshooting and recovery of tooling issues.",
+      "description": "Precision molds engineered for the actual production environment. We support new builds, modification work, troubleshooting and recovery of tooling issues. ",
       "bullets": [
         "CAD/CAM, CNC, EDM and inspection-led workflow",
         "Complex mold engineering and production troubleshooting",
@@ -88,6 +88,16 @@
           "image": "assets/images/showcase/molds/lens-insert.jpg",
           "alt": "Precision machined optical reflector mold insert",
           "caption": "Precision-machined optical lens mold insert detail"
+        },
+        {
+          "image": "assets/images/portfolio/image11.jpeg",
+          "alt": "Nylon Glass Field Mold",
+          "caption": "Injection mold for Electrical Part"
+        },
+        {
+          "image": "assets/images/portfolio/image13.jpeg",
+          "alt": "Mold for Dinosaur sand Toy",
+          "caption": "PP / HDPE molding"
         }
       ]
     },
