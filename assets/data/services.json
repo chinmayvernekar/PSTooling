@@ -28,19 +28,19 @@
           "caption": "Concept ideation, 3D CAD modelling and manufacturable prototype validation"
         },
         {
-          "image": "assets/images/showcase/general-engineering/blower.jpg",
+          "image": "assets/images/AK_handfryer.jpg",
           "alt": "3D CAD assembly of an industrial blower housing",
           "caption": "Industrial blower housing 3D CAD assembly and airflow geometry"
         },
         {
-          "image": "assets/images/showcase/white-goods/front-body-cabinet.jpg",
-          "alt": "3D CAD model of an appliance front body cabinet",
-          "caption": "Thin-wall appliance enclosure design engineered for moldability"
+          "image": "assets/images/portfolio/image6.jpeg",
+          "alt": "Sanitiser dispenser",
+          "caption": "Product development till Manufacturing"
         },
         {
-          "image": "assets/images/showcase/electrical/eolr.jpg",
-          "alt": "3D CAD model of an electrical enclosure assembly",
-          "caption": "Multi-feature electrical housing CAD design and rib engineering"
+          "image": "assets/images/portfolio/image4.jpeg",
+          "alt": "Board Games Cube",
+          "caption": "Fit and Finish"
         }
       ]
     },
